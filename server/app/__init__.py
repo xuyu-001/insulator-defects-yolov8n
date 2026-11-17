@@ -1,0 +1,2 @@
+"""Insulator inspection service package."""
+

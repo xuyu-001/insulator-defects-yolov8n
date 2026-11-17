@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-13",
+  "record_count": 70,
+  "method_entries_including_baseline": 30,
+  "all_metrics_recomputed_from_source_csv": true,
+  "all_source_hashes_match": true,
+  "all_local_code_paths_exist": true,
+  "report_sha256": "d8afe135e1459946f7244bb5f9892837638f15cc74b19db17fce8913cbc693b0",
+  "human_verification": "pending",
+  "training_or_weight_mutation": false
+}

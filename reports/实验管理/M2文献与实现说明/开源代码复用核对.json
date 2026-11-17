@@ -1,0 +1,17 @@
+{
+  "checked_date": "2026-11-13",
+  "upstream_commit": "734ba850ccf71ed9250d5140b92ef7680dac2960",
+  "official_api_source": "https://api.github.com/repos/ultralytics/ultralytics/contents/ultralytics/data/augment.py?ref=734ba850ccf71ed9250d5140b92ef7680dac2960",
+  "upstream_git_blob": "562bed68985a1c6dd48fc2b9dd363d11cfdc7a30",
+  "api_content_comparison_observed": "upstream and original match after normalizing CRLF and LF",
+  "upstream_size_bytes": 149067,
+  "local_size_bytes": 152380,
+  "original": "ultralytics\\ultralytics\\data\\augment.py",
+  "working_copy": "修改附件\\ultralytics-yolov8\\ultralytics\\data\\augment.py",
+  "local_files_byte_identical": true,
+  "local_sha256": "0677af61ff9ed6a57d64e92c3c802d5c69542c29dcf0f072c9880ac85b35c6b7",
+  "machine_checked": true,
+  "human_verification": "pending",
+  "training_code_modified": false,
+  "training_started": false
+}

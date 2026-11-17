@@ -1,0 +1,23 @@
+{
+  "checked_at_local": "2026-11-11T16:57:57",
+  "adapter": "AMD Radeon RX 6750 GRE 10GB\u0000",
+  "network_device": "privateuseone:0",
+  "loss_device": "cpu",
+  "batch_size": 2,
+  "image_size": 128,
+  "requested_steps": 2,
+  "scope": "Synthetic images/boxes and random weights; full YOLOv8 loss and backward, not an insulator experiment or high-level Trainer validation.",
+  "first_step_cpu_loss": 29.331634521484375,
+  "first_step_hybrid_loss": 29.331640243530273,
+  "first_layer_gradient_relative_l2_error": 2.5146528059849516e-05,
+  "status": "passed",
+  "completed_steps": 2,
+  "synthetic_losses": [
+    29.331640243530273,
+    28.837608337402344
+  ],
+  "first_layer_max_weight_change": 0.0008889138698577881,
+  "gradient_device": "privateuseone:0",
+  "warnings": [],
+  "elapsed_seconds": 1.63
+}

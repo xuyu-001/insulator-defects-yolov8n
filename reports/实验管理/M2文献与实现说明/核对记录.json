@@ -1,0 +1,279 @@
+{
+  "report_date": "2026-11-13",
+  "status": "machine_checked_human_review_pending",
+  "submission_ready": false,
+  "local_sources": [
+    {
+      "id": "A1",
+      "path": "runs/final-eval-gpu/best-metrics.csv",
+      "scope": "各模型最佳 epoch 指标",
+      "sha256": "bc5d55a3c4d369b56982f909b79f83959be97f4c09ebef8320d5d8a8a4cd4d20",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A2",
+      "path": "runs/final-eval-gpu/native/args.yaml",
+      "scope": "原生训练配置",
+      "sha256": "81d0f5f7619b0e3e54adcb5ccf5e9d6175ff3fdd8effa80542a3e2fcdac6d90e",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A3",
+      "path": "runs/final-eval-gpu/m2-mixcut/args.yaml",
+      "scope": "M2 训练配置",
+      "sha256": "4f2b449bdbc8c2c5d2ce8c8bcdf243bdd52fa3a1713acbb4e66bc783111c6b8a",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A4",
+      "path": "修改附件/ultralytics-yolov8/scripts/train_aerial_small.py",
+      "scope": "参数入口与模型配置",
+      "sha256": "b668217c5f552a259459dd46dad77a1416891cdf8a27f0ee6e313412a47e1d62",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A5",
+      "path": "修改附件/ultralytics-yolov8/ultralytics/data/augment.py",
+      "scope": "MixUp CutMix 与流水线",
+      "sha256": "0677af61ff9ed6a57d64e92c3c802d5c69542c29dcf0f072c9880ac85b35c6b7",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A6",
+      "path": "修改附件/ultralytics-yolov8/ultralytics/data/dataset.py",
+      "scope": "训练增强构建和关闭",
+      "sha256": "b38140c37ddb5bc16e4f3f8220748df83aa3d7208b0ea1d42eaef40796018efe",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A7",
+      "path": "runs/final-eval-gpu/train.log",
+      "scope": "训练环境 优化器 阶段切换 单类记录",
+      "sha256": "40b11adbf47cf00e602208d9fb99ac1fff67929fe70348d74a7043e1db603cde",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A8",
+      "path": "datasets/UVInsDet/README.md",
+      "scope": "原始数据来源及标注说明",
+      "sha256": "682f1622f422002fb8024a9ca438ee473bc42e29403ac2cdfcbc52be666cb1b4",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A9",
+      "path": "云端训练包/dataset/annotations/coco/instances_train.json",
+      "scope": "训练图像 实例 小框计数",
+      "sha256": "9bd599817060f8cfe13e73d099c0781acd27f6eaba77d1988d1f17c9b2e7bc9e",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A10",
+      "path": "云端训练包/dataset/annotations/coco/instances_test.json",
+      "scope": "评估图像 实例 小框计数",
+      "sha256": "8a3759b32fff88a330efb8232fe1c70f206afb156e7135f527608373b971c8cf",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A11",
+      "path": "修改附件/ultralytics-yolov8/ultralytics/utils/metrics.py",
+      "scope": "bbox_ioa 的分母定义",
+      "sha256": "1ecedbdb9302f543cd51d0e63213e40fc4f996a65ef552ef1e253bb82fa0d540",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A12",
+      "path": "runs/final-eval-gpu/run.sh",
+      "scope": "原始训练命令",
+      "sha256": "839cc557aafd403b44ef68565449ac3661115f74b1912ee720454141d17583c1",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A13",
+      "path": "runs/final-eval-gpu/native/results.csv",
+      "scope": "原生逐 epoch 指标",
+      "sha256": "f269e0e877e8d9e84bee3073a3662032cc4a1e8ae618a09fa660a7221411eb3b",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A14",
+      "path": "runs/final-eval-gpu/m2-mixcut/results.csv",
+      "scope": "M2 逐 epoch 指标",
+      "sha256": "eada512cb9965bdbd6d88337748f5a9b5d76311b5ca2bdb357a84f95f7b73d92",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A15",
+      "path": "runs/all-trials-gpu/uvinsdet/runs-v11/distill-focal-mix-seed0/args.yaml",
+      "scope": "历史 MixUp 候选的混杂因素",
+      "sha256": "5bea79915779315aa8bf0a1fae9086952fec7efc54487e7a466deab76a360a78",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A16",
+      "path": "runs/all-trials-gpu/uvinsdet/runs-v11/distill-focal-cut-seed0/args.yaml",
+      "scope": "历史 CutMix 候选的混杂因素",
+      "sha256": "997c38dd8ae07cae7be17ccd2f41537988d9a9147e22b1c2557dadf581b3b261",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A17",
+      "path": "runs/three-module-v2-gpu/round19_round20_benchmark.json",
+      "scope": "最近一次统一前向测速",
+      "sha256": "63aa8c9fae64a0e59152227f83daa828caedfaa86a1448a349ae97e0b02f1992",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A18",
+      "path": "修改附件/ultralytics-yolov8/ultralytics/cfg/default.yaml",
+      "scope": "框架默认增强参数",
+      "sha256": "9e11c15a22ef9cab4a160de532bcf3e7400302ad9ff7703812a4781526f645f5",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A19",
+      "path": "修改附件/ultralytics-yolov8/ultralytics/engine/trainer.py",
+      "scope": "关闭增强的训练时点",
+      "sha256": "5e662ed5f440fecb413ed03949fc026c60bb50e807a72e1d863df9c804c85f1a",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "A20",
+      "path": "最终模型/yolov8n-M2-only/best.pt",
+      "scope": "保留 M2 权重",
+      "sha256": "31dcc3a5047698de0983a11d1c7735e5d4a42716a624ebaec2912d9605286211",
+      "machine_checked": true,
+      "human_verification": "pending"
+    }
+  ],
+  "web_sources": [
+    {
+      "id": "W1",
+      "scope": "mixup: Beyond Empirical Risk Minimization",
+      "url": "https://arxiv.org/abs/1710.09412",
+      "sha256_retrieved_html": "da5fbb70fe4f400ddcf1268df07ab80a487358a96e0880bad540dec8bfa22cf5",
+      "accessed_at": "2026-11-13T16:16:11",
+      "machine_retrieved": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "W2",
+      "scope": "mixup 正文 第 1 与第 2 节",
+      "url": "https://arxiv.org/html/1710.09412",
+      "sha256_retrieved_html": "eba73e6e80bf99a41b14d26ae61647033b76143e5c5cc47c66f3c0fa7da83ce7",
+      "accessed_at": "2026-11-13T16:16:11",
+      "machine_retrieved": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "W3",
+      "scope": "CutMix CVF 官方出版记录",
+      "url": "https://openaccess.thecvf.com/content_ICCV_2019/html/Yun_CutMix_Regularization_Strategy_to_Train_Strong_Classifiers_With_Localizable_Features_ICCV_2019_paper.html",
+      "sha256_retrieved_html": "384bde7e2ac7bd25721cf2fde1129e1fcbbeaf9a825800d1eb107abcb4249a2a",
+      "accessed_at": "2026-11-13T16:16:12",
+      "machine_retrieved": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "W4",
+      "scope": "Scientific Agent Skills 编写工具来源",
+      "url": "https://arxiv.org/abs/2609.00065",
+      "sha256_retrieved_html": "87e5d6378d900a1a9299aaf8c9e13ea37db5de5bebd0c7f7af29255b457402d7",
+      "accessed_at": "2026-11-13T16:16:13",
+      "machine_retrieved": true,
+      "human_verification": "pending"
+    }
+  ],
+  "args_diff": {
+    "mixup": [
+      "0.0",
+      "0.1"
+    ],
+    "cutmix": [
+      "0.0",
+      "0.1"
+    ],
+    "name": [
+      "native",
+      "m2-mixcut"
+    ],
+    "save_dir": [
+      "/root/autodl-tmp/uvinsdet/runs-final-eval/native",
+      "/root/autodl-tmp/uvinsdet/runs-final-eval/m2-mixcut"
+    ]
+  },
+  "best_epoch_metrics": {
+    "native": {
+      "epoch": "99",
+      "metrics/precision(B)": "0.90781",
+      "metrics/recall(B)": "0.80126",
+      "metrics/mAP50(B)": "0.88141",
+      "metrics/mAP50-95(B)": "0.6656"
+    },
+    "m2-mixcut": {
+      "epoch": "100",
+      "metrics/precision(B)": "0.8725",
+      "metrics/recall(B)": "0.84582",
+      "metrics/mAP50(B)": "0.89594",
+      "metrics/mAP50-95(B)": "0.69321"
+    }
+  },
+  "dataset_counts": {
+    "train": {
+      "images": 398,
+      "instances": 948,
+      "bbox_area_under_1024": 17
+    },
+    "test": {
+      "images": 193,
+      "instances": 467,
+      "bbox_area_under_1024": 3
+    }
+  },
+  "benchmark_protocol": {
+    "precision": "FP32",
+    "fused": true,
+    "batch": 1,
+    "imgsz": 640,
+    "warmup": 20,
+    "timed_forward": 100,
+    "includes": "raw model forward only",
+    "excludes": "image loading, preprocessing, NMS, and output plotting"
+  },
+  "benchmark": [
+    {
+      "label": "native",
+      "parameter_count": 3132707,
+      "gflops": 8.6378112,
+      "cuda_median_ms": 4.535135984420776,
+      "weights_sha256": "f9c014c20ce49c64d3e8f14e17a23504e2d0b863f5fbda8ae16e84e2e73b5989"
+    },
+    {
+      "label": "m2-only",
+      "parameter_count": 3132707,
+      "gflops": 8.6378112,
+      "cuda_median_ms": 4.728655815124512,
+      "weights_sha256": "31dcc3a5047698de0983a11d1c7735e5d4a42716a624ebaec2912d9605286211"
+    }
+  ],
+  "m2_weights_sha256": "31dcc3a5047698de0983a11d1c7735e5d4a42716a624ebaec2912d9605286211",
+  "training_started_by_this_builder": false
+}

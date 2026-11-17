@@ -1,0 +1,41 @@
+{
+  "checked_on": "2026-11-11",
+  "skills": [
+    {
+      "skill": "citation-management",
+      "path": "C:\\Users\\Administrator\\.codex\\skills\\citation-management",
+      "entry_exists": true,
+      "file_count": 23,
+      "cli_help_exit_code": 0
+    },
+    {
+      "skill": "literature-review",
+      "path": "C:\\Users\\Administrator\\.codex\\skills\\literature-review",
+      "entry_exists": true,
+      "file_count": 12,
+      "cli_help_exit_code": 0
+    },
+    {
+      "skill": "scientific-writing",
+      "path": "C:\\Users\\Administrator\\.codex\\skills\\scientific-writing",
+      "entry_exists": true,
+      "file_count": 32,
+      "cli_help_exit_code": 0
+    },
+    {
+      "skill": "scientific-visualization",
+      "path": "C:\\Users\\Administrator\\.codex\\skills\\scientific-visualization",
+      "entry_exists": true,
+      "file_count": 19,
+      "cli_help_exit_code": 0
+    },
+    {
+      "skill": "jupyter-notebook",
+      "path": "C:\\Users\\Administrator\\.codex\\skills\\jupyter-notebook",
+      "entry_exists": true,
+      "file_count": 12,
+      "cli_help_exit_code": 0
+    }
+  ],
+  "scope": "Entry files and CLI startup only; optional network, paid services and all workflows are not validated."
+}

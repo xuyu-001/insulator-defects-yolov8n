@@ -1,0 +1,30 @@
+[Unit]
+Description=Insulator Inspection FastAPI Service
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/opt/insulator-inspection/server
+Environment=HOST=127.0.0.1
+Environment=PORT=8000
+Environment=DATA_DIR=/opt/insulator-inspection/server/data
+Environment=DATABASE_URL=sqlite:////opt/insulator-inspection/server/data/insulator.db
+Environment=MODEL_PATH=/opt/insulator-inspection/models/best.pt
+Environment=DEFECT_MODEL_PATH=/opt/insulator-inspection/models/insulator_defect_rtdetr_r18.pt
+Environment=DEVICE=cpu
+Environment=IMGSZ=640
+Environment=CONF_THRESHOLD=0.35
+Environment=IOU_THRESHOLD=0.45
+Environment=DEFECT_CONF_THRESHOLD=0.30
+Environment=MAX_UPLOAD_MB=200
+Environment=CORS_ORIGINS=*
+ExecStart=/opt/insulator-inspection/venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 1
+Restart=always
+RestartSec=3
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target
+

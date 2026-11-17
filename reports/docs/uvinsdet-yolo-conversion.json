@@ -1,0 +1,39 @@
+{
+  "train": {
+    "images": 398,
+    "boxes": 948,
+    "negative_images": 37,
+    "dropped_annotations": 0,
+    "instances_by_class": {
+      "glass": 937,
+      "porcelain": 11
+    },
+    "categories": {
+      "1": "glass",
+      "2": "porcelain"
+    }
+  },
+  "test": {
+    "images": 193,
+    "boxes": 467,
+    "negative_images": 16,
+    "dropped_annotations": 0,
+    "instances_by_class": {
+      "glass": 455,
+      "porcelain": 12
+    },
+    "categories": {
+      "1": "glass",
+      "2": "porcelain"
+    }
+  },
+  "data_yaml": {
+    "path": "C:/Users/Administrator/Documents/ChatGPT/yolov8/datasets/UVInsDet/data",
+    "train": "images/train",
+    "val": "images/test",
+    "names": {
+      "0": "glass",
+      "1": "porcelain"
+    }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "round10_wiou_summary.json": {
+    "baseline": {
+      "mAP50": 0.88141,
+      "mAP50_95": 0.6656,
+      "recall": 0.80126
+    },
+    "screen_rule": {
+      "mAP50_95_gain": 0.005,
+      "mAP50_tolerance": 0.002,
+      "mAP50_gain": 0.005,
+      "mAP50_95_tolerance": 0.002
+    },
+    "confirm_mean_gain": 0.003,
+    "module": "M3",
+    "candidate": "WIoU v3",
+    "status": "rejected_at_seed0",
+    "records": [
+      {
+        "module": "M3",
+        "candidate": "WIoU v3",
+        "box_iou": "wiou_v3",
+        "seed": 0,
+        "run_name": "round10-m3-wiou-v3-seed0",
+        "best_epoch": 90,
+        "precision": 0.88462,
+        "recall": 0.80728,
+        "mAP50": 0.88116,
+        "mAP50_95": 0.66119,
+        "result_path": "/root/autodl-tmp/uvinsdet-wiou-v3/runs-v12/round10-m3-wiou-v3-seed0/results.csv",
+        "weights_path": "/root/autodl-tmp/uvinsdet-wiou-v3/runs-v12/round10-m3-wiou-v3-seed0/weights/best.pt"
+      }
+    ],
+    "mean_mAP50_95": 0.66119,
+    "mean_gain": -0.004409999999999914,
+    "positive_seeds": 0
+  },
+  "round11_shapeiou_summary.json": {
+    "baseline": {
+      "mAP50": 0.88141,
+      "mAP50_95": 0.6656,
+      "recall": 0.80126
+    },
+    "screen_rule": {
+      "mAP50_95_gain": 0.005,
+      "mAP50_tolerance": 0.002,
+      "mAP50_gain": 0.005,
+      "mAP50_95_tolerance": 0.002
+    },
+    "confirm_mean_gain": 0.003,
+    "module": "M3",
+    "candidate": "Shape-IoU",
+    "status": "rejected_at_seed0",
+    "records": [
+      {
+        "module": "M3",
+        "candidate": "Shape-IoU",
+        "box_iou": "shapeiou",
+        "seed": 0,
+        "run_name": "round11-m3-shapeiou-seed0",
+        "best_epoch": 98,
+        "precision": 0.85181,
+        "recall": 0.8394,
+        "mAP50": 0.87917,
+        "mAP50_95": 0.6684,
+        "result_path": "/root/autodl-tmp/uvinsdet-wiou-v3/runs-v13/round11-m3-shapeiou-seed0/results.csv",
+        "weights_path": "/root/autodl-tmp/uvinsdet-wiou-v3/runs-v13/round11-m3-shapeiou-seed0/weights/best.pt"
+      }
+    ],
+    "mean_mAP50_95": 0.6684,
+    "mean_gain": 0.0028000000000000247,
+    "positive_seeds": 1
+  },
+  "round12_mask_copy_summary.json": {
+    "baseline": {
+      "mAP50": 0.88141,
+      "mAP50_95": 0.6656,
+      "recall": 0.80126
+    },
+    "screen_rule": {
+      "mAP50_95_gain": 0.005,
+      "mAP50_tolerance": 0.002,
+      "mAP50_gain": 0.005,
+      "mAP50_95_tolerance": 0.002
+    },
+    "confirm_mean_gain": 0.003,
+    "module": "M3",
+    "candidate": "Polygon-Mask CopyPaste",
+    "polygon_conversion": {
+      "train": {
+        "images": 398,
+        "instances": 948,
+        "skipped": 0,
+        "output_dir": "/root/autodl-tmp/uvinsdet-wiou-v3/dataset/labels/train"
+      }
+    },
+    "status": "rejected_at_seed0",
+    "records": [
+      {
+        "module": "M3",
+        "candidate": "Polygon-Mask CopyPaste",
+        "copy_paste": 0.3,
+        "copy_paste_mode": "mixup",
+        "seed": 0,
+        "run_name": "round12-m3-mask-copy-seed0",
+        "best_epoch": 98,
+        "precision": 0.86811,
+        "recall": 0.83154,
+        "mAP50": 0.88217,
+        "mAP50_95": 0.66878,
+        "result_path": "/root/autodl-tmp/uvinsdet-wiou-v3/runs-v14/round12-m3-mask-copy-seed0/results.csv",
+        "weights_path": "/root/autodl-tmp/uvinsdet-wiou-v3/runs-v14/round12-m3-mask-copy-seed0/weights/best.pt"
+      }
+    ],
+    "mean_mAP50_95": 0.66878,
+    "mean_gain": 0.0031800000000000717,
+    "positive_seeds": 1
+  },
+  "round13_foreground_summary.json": {
+    "baseline": {
+      "mAP50": 0.88141,
+      "mAP50_95": 0.6656,
+      "recall": 0.80126
+    },
+    "screen_rule": {
+      "mAP50_95_gain": 0.005,
+      "mAP50_tolerance": 0.002,
+      "mAP50_gain": 0.005,
+      "mAP50_95_tolerance": 0.002
+    },
+    "confirm_mean_gain": 0.003,
+    "module": "M3",
+    "candidate": "Polygon-Mask Foreground",
+    "status": "rejected_at_seed0",
+    "records": [
+      {
+        "module": "M3",
+        "candidate": "Polygon-Mask Foreground",
+        "fg_gain": 0.1,
+        "seed": 0,
+        "run_name": "round13-m3-mask-foreground-seed0",
+        "best_epoch": 66,
+        "precision": 0.87741,
+        "recall": 0.79657,
+        "mAP50": 0.88182,
+        "mAP50_95": 0.66092,
+        "result_path": "/root/autodl-tmp/uvinsdet-wiou-v3/runs-v15/round13-m3-mask-foreground-seed0/results.csv",
+        "weights_path": "/root/autodl-tmp/uvinsdet-wiou-v3/runs-v15/round13-m3-mask-foreground-seed0/weights/best.pt"
+      }
+    ],
+    "mean_mAP50_95": 0.66092,
+    "mean_gain": -0.0046800000000000175,
+    "positive_seeds": 0
+  },
+  "round14_mask_copy_05_summary.json": {
+    "baseline": {
+      "mAP50": 0.88141,
+      "mAP50_95": 0.6656,
+      "recall": 0.80126
+    },
+    "screen_rule": {
+      "mAP50_95_gain": 0.005,
+      "mAP50_tolerance": 0.002,
+      "mAP50_gain": 0.005,
+      "mAP50_95_tolerance": 0.002
+    },
+    "confirm_mean_gain": 0.003,
+    "module": "M3",
+    "candidate": "Polygon-Mask CopyPaste p=0.5",
+    "status": "rejected_at_seed0",
+    "records": [
+      {
+        "module": "M3",
+        "candidate": "Polygon-Mask CopyPaste p=0.5",
+        "copy_paste": 0.5,
+        "copy_paste_mode": "mixup",
+        "seed": 0,
+        "run_name": "round14-m3-mask-copy05-seed0",
+        "best_epoch": 100,
+        "precision": 0.85744,
+        "recall": 0.8243,
+        "mAP50": 0.8812,
+        "mAP50_95": 0.66976,
+        "result_path": "/root/autodl-tmp/uvinsdet-wiou-v3/runs-v16/round14-m3-mask-copy05-seed0/results.csv",
+        "weights_path": "/root/autodl-tmp/uvinsdet-wiou-v3/runs-v16/round14-m3-mask-copy05-seed0/weights/best.pt"
+      }
+    ],
+    "mean_mAP50_95": 0.66976,
+    "mean_gain": 0.0041600000000000525,
+    "positive_seeds": 1
+  },
+  "round15_m2m3_summary.json": {
+    "module": "M2+M3",
+    "candidate": "MixUp + CutMix + Polygon-Mask CopyPaste p=0.5",
+    "seed": 0,
+    "run_name": "round15-m2m3-maskcopy-seed0",
+    "best_epoch": 88,
+    "precision": 0.86626,
+    "recall": 0.81833,
+    "mAP50": 0.89207,
+    "mAP50_95": 0.67985,
+    "result_path": "/root/autodl-tmp/uvinsdet-wiou-v3/runs-v17/round15-m2m3-maskcopy-seed0/results.csv",
+    "weights_path": "/root/autodl-tmp/uvinsdet-wiou-v3/runs-v17/round15-m2m3-maskcopy-seed0/weights/best.pt"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "python": "3.12.14",
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "ultralytics": "8.4.210",
+    "sahi": "0.14.0",
+    "supervision": "0.31.6",
+    "tensorboard": "2.21.0",
+    "jupyterlab": "4.6.6",
+    "ipykernel": "7.4.0",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "requests": "2.34.2",
+    "pypdf": "7.0.1"
+  },
+  "device_tested": "cpu",
+  "cuda_available": false,
+  "checks": [
+    "torchvision_nms",
+    "yolov8n_forward",
+    "supervision_annotation",
+    "sahi_sliced_inference"
+  ],
+  "research_metrics": null,
+  "note": "Synthetic smoke test only. Not an insulator model or an accuracy/speed benchmark."
+}

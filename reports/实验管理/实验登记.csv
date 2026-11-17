@@ -1,0 +1,14 @@
+experiment_id,round,module,hypothesis,change,status,primary_metric,secondary_metric,latency_ms,weight_path,result_path,conclusion
+EXP-BASE-001,0,baseline,YOLOv8n reference,Original YOLOv8n,complete,0.66560,0.88141,4.512,runs/uvinsdet-baseline-gpu/weights/best.pt,runs/uvinsdet-baseline-gpu,
+EXP-R1-M1,1,M1,High-resolution P2 improves small-object recall,DetailDown + P2 + four-scale head,rejected,0.57105,0.83058,5.787,归档/第一轮_M1_P2_M2_ShapeC2f/results/five_gpu_runs.tar.gz,归档/第一轮_M1_P2_M2_ShapeC2f/results/five_gpu_runs.tar.gz,P2 increased cost and reduced accuracy
+EXP-R1-M2,1,M2,Directional strip features model elongated targets,ShapeC2f,rejected,0.63306,0.87384,5.599,归档/第一轮_M1_P2_M2_ShapeC2f/results/five_gpu_runs.tar.gz,归档/第一轮_M1_P2_M2_ShapeC2f/results/five_gpu_runs.tar.gz,No stable gain
+EXP-R1-M3,1,M3,Small-object assignment and NWD improve recall,SmallObjectDetect + NWD,neutral,0.66385,0.88489,4.812,归档/第一轮_M1_P2_M2_ShapeC2f/results/five_gpu_runs.tar.gz,归档/第一轮_M1_P2_M2_ShapeC2f/results/five_gpu_runs.tar.gz,Near parity with baseline
+EXP-R2-M1,2,M1,Dilated context improves clutter rejection,ContextC2f,rejected,0.64087,0.86356,5.618,runs/second-round-gpu/second-m1/weights/best.pt,runs/second-round-gpu/second-m1,Below baseline
+EXP-R2-M2,2,M2,Difference-gated fusion improves cross-scale selection,AdaptiveFusion,rejected,0.60626,0.86553,4.949,runs/second-round-gpu/second-m2/weights/best.pt,runs/second-round-gpu/second-m2,Recall improved but localization degraded
+EXP-R2-M3,2,M3,Retained M3 under new configuration,SmallObjectDetect + NWD,neutral,0.66383,0.88216,4.812,runs/second-round-gpu/second-m3/weights/best.pt,runs/second-round-gpu/second-m3,Near parity with baseline
+EXP-R3-M1,3,M1,ADown preserves detail with lower cost,ADown at P2-P4 downsample,pending,,,,,,
+EXP-R3-M2,3,M2,Pair-guided deformation aligns cross-scale features,AlignedFusion in neck,pending,,,,,,
+EXP-R3-M3,3,M3,EIoU improves elongated-box localization,CIoU -> EIoU,pending,,,,,,
+EXP-FINAL-M3-FOCAL,10,M3,Static focal weighting improves hard-box localization,Focal-EIoU,rejected,0.66311,0.87080,4.601,实验权重/FINAL-EVAL-M3-focal/best.pt,runs/final-eval-gpu/m3-focal,Below native in mAP50 and mAP50-95
+EXP-R10-M3-WIOU-V3,11,M3,Dynamic non-monotonic focusing improves regression,CIoU -> WIoU v3,pending,,,,,,
+EXP-R16-M1M2-CLEAN,12,M1+M2,Distillation and strong augmentation are complementary,Teacher distillation + MixUp 0.1 + CutMix 0.1 + CIoU,rejected,0.67770,0.89723,4.56,实验权重/M1M2-CLEAN-seed0/best.pt,runs/m1m2-clean-gpu/runs-v18/round16-m1m2-clean-seed0,Below M2-only mAP50-95 by 0.01551

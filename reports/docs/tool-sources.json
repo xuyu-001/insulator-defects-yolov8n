@@ -1,0 +1,32 @@
+{
+  "installed_on": "2026-11-11",
+  "timezone": "Asia/Shanghai",
+  "skills": [
+    {
+      "repository": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "commit": "2d2065fb4520fa3f3f2bcf61cff26ec8b7eba4b5",
+      "paths": ["skills/citation-management", "skills/literature-review", "skills/scientific-writing", "skills/scientific-visualization"],
+      "destination": "C:/Users/Administrator/.codex/skills",
+      "license": "MIT"
+    },
+    {
+      "repository": "https://github.com/openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "paths": ["skills/.curated/jupyter-notebook"],
+      "destination": "C:/Users/Administrator/.codex/skills"
+    }
+  ],
+  "python_projects": [
+    {"repository": "https://github.com/ultralytics/ultralytics", "distribution": "ultralytics", "version": "8.4.210", "source_ref": "v8.4.210", "source_commit": "c6427a7816d42ab4022b5f9a0242fe93e40e1ff8", "license": "AGPL-3.0"},
+    {"repository": "https://github.com/obss/sahi", "distribution": "sahi", "version": "0.14.0", "license": "MIT"},
+    {"repository": "https://github.com/roboflow/supervision", "distribution": "supervision", "version": "0.31.6", "source_ref": "0.31.6", "source_commit": "08dc0963213f51877877bcb3fe3f1eea1def07fb", "license": "MIT"},
+    {"repository": "https://github.com/pytorch/pytorch", "distribution": "torch", "version": "2.15.0+cpu", "wheel_index": "https://download.pytorch.org/whl/cpu"},
+    {"repository": "https://github.com/tensorflow/tensorboard", "distribution": "tensorboard"},
+    {"repository": "https://github.com/jupyterlab/jupyterlab", "distribution": "jupyterlab"},
+    {"repository": "https://github.com/matplotlib/matplotlib", "distribution": "matplotlib"},
+    {"repository": "https://github.com/mwaskom/seaborn", "distribution": "seaborn"}
+  ],
+  "installation_method": "Skills: official skill-installer helper with pinned commits. Python libraries: published wheels in the project virtual environment. Full upstream repositories are not cloned.",
+  "preexisting_skill": "academic-research-suite (kept as installed)",
+  "verification": "See environment-check.json and skill-check.json for actual results. Installed skills do not imply that every optional API or service is configured."
+}

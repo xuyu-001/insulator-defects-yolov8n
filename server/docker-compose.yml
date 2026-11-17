@@ -1,0 +1,28 @@
+services:
+  api:
+    build: .
+    container_name: insulator-inspection-api
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      APP_NAME: Insulator Inspection API
+      HOST: 0.0.0.0
+      PORT: "8000"
+      DATA_DIR: /srv/app/data
+      DATABASE_URL: sqlite:////srv/app/data/insulator.db
+      MODEL_PATH: /models/best.pt
+      DEFECT_MODEL_PATH: /defect-models/insulator_defect_rtdetr_r18.pt
+      DEVICE: cpu
+      IMGSZ: "640"
+      CONF_THRESHOLD: "0.35"
+      IOU_THRESHOLD: "0.45"
+      DEFECT_CONF_THRESHOLD: "0.30"
+      MAX_UPLOAD_MB: "200"
+      API_KEY: ""
+      CORS_ORIGINS: "*"
+    volumes:
+      - ./data:/srv/app/data
+      - ./models:/defect-models:ro
+      - ../最终模型/yolov8n-final/best.pt:/models/best.pt:ro
+

@@ -1,0 +1,578 @@
+{
+  "date": "2026-11-13",
+  "classes": [
+    {
+      "class": "RFCAConv",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 350,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "RFC2f",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 413,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "ResidualRFC2f",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 444,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "DetailDown",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 455,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "DeformableConv2d",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 489,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "ResidualDCNC2f",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 534,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "ShapeC2f",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 608,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "ContextC2f",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 666,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "AdaptiveFusion",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 675,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "AlignedFusion",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 746,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "C2fDSC",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 790,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "DySampleUp",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 799,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "VerticalC2f",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 855,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "ADown",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 1477,
+      "exists_upstream": true,
+      "ast_identical_upstream": true
+    },
+    {
+      "class": "CIB",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 1733,
+      "exists_upstream": true,
+      "ast_identical_upstream": true
+    },
+    {
+      "class": "C2fCIB",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 1778,
+      "exists_upstream": true,
+      "ast_identical_upstream": true
+    },
+    {
+      "class": "C2PSA",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 1980,
+      "exists_upstream": true,
+      "ast_identical_upstream": true
+    },
+    {
+      "class": "C2fPSA",
+      "file": "ultralytics/nn/modules/block.py",
+      "line": 2035,
+      "exists_upstream": true,
+      "ast_identical_upstream": true
+    },
+    {
+      "class": "SmallObjectDetect",
+      "file": "ultralytics/nn/modules/head.py",
+      "line": 316,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "ForegroundGuidedDetect",
+      "file": "ultralytics/nn/modules/head.py",
+      "line": 343,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "MaskGuidedDetect",
+      "file": "ultralytics/nn/modules/head.py",
+      "line": 388,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "MaskAuxDetect",
+      "file": "ultralytics/nn/modules/head.py",
+      "line": 444,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "SmallObjectAssigner",
+      "file": "ultralytics/utils/tal.py",
+      "line": 394,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "ShapeAwareAssigner",
+      "file": "ultralytics/utils/tal.py",
+      "line": 436,
+      "exists_upstream": false,
+      "ast_identical_upstream": false
+    },
+    {
+      "class": "DistillationModel",
+      "file": "ultralytics/nn/distill_model.py",
+      "line": 33,
+      "exists_upstream": true,
+      "ast_identical_upstream": true
+    },
+    {
+      "class": "MixUp",
+      "file": "ultralytics/data/augment.py",
+      "line": 784,
+      "exists_upstream": true,
+      "ast_identical_upstream": true
+    },
+    {
+      "class": "CutMix",
+      "file": "ultralytics/data/augment.py",
+      "line": 886,
+      "exists_upstream": true,
+      "ast_identical_upstream": true
+    },
+    {
+      "class": "CopyPaste",
+      "file": "ultralytics/data/augment.py",
+      "line": 1940,
+      "exists_upstream": true,
+      "ast_identical_upstream": true
+    }
+  ],
+  "archives": [
+    {
+      "archive": "tmp/round3_code.tar.gz",
+      "members": [
+        {
+          "name": "ultralytics/utils/loss.py",
+          "sha256": "f79f0843e35eb03aad856e77e80b8e1c4216643fd5a8b9e2d5aaefd60cb04238",
+          "focal_eiou_branch": null,
+          "bbox_loss_forward": "def forward(\r\n        self,\r\n        pred_dist: torch.Tensor,\r\n        pred_bboxes: torch.Tensor,\r\n        anchor_points: torch.Tensor,\r\n        target_bboxes: torch.Tensor,\r\n        target_scores: torch.Tensor,\r\n        target_scores_sum: torch.Tensor,\r\n        fg_mask: torch.Tensor,\r\n        imgsz: torch.Tensor,\r\n        stride: torch.Tensor,\r\n    ) -> tuple[torch.Tensor, torch.Tensor]:\r\n        \"\"\"Compute CIoU and DFL (or L1 when reg_max <= 1) losses for bounding boxes.\"\"\"\r\n        fg_mask = fg_mask.nonzero(as_tuple=True)  # index once; long-index gathers and their backward do not sync\r\n        weight = target_scores[fg_mask].sum(-1, keepdim=True)\r\n        if self.iou_type == \"eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n        else:\r\n            iou = bbox_iou(pred_bboxes[fg_mask], target_bboxes[fg_mask], xywh=False, CIoU=True)\r\n        loss_iou = ((1.0 - iou) * weight).sum() / target_scores_sum\r\n\r\n        # DFL loss\r\n        if self.dfl_loss:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes, self.dfl_loss.reg_max - 1)\r\n            loss_dfl = self.dfl_loss(pred_dist[fg_mask].view(-1, self.dfl_loss.reg_max), target_ltrb[fg_mask]) * weight\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n        else:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes)\r\n            # normalize ltrb by image size\r\n            target_ltrb = target_ltrb * stride\r\n            target_ltrb[..., 0::2] /= imgsz[1]\r\n            target_ltrb[..., 1::2] /= imgsz[0]\r\n            pred_dist = pred_dist * stride\r\n            pred_dist[..., 0::2] /= imgsz[1]\r\n            pred_dist[..., 1::2] /= imgsz[0]\r\n            loss_dfl = (\r\n                F.l1_loss(pred_dist[fg_mask], target_ltrb[fg_mask], reduction=\"none\").mean(-1, keepdim=True) * weight\r\n            )\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n\r\n        return loss_iou, loss_dfl"
+        },
+        {
+          "name": "ultralytics/models/utils/loss.py",
+          "sha256": "b9cbfed4a8108c4c07fde8b52afb6e5e10f6177b2cab48b808595b7892f77b31",
+          "focal_eiou_branch": null,
+          "bbox_loss_forward": null
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-full.yaml",
+          "sha256": "cf535ba520f614ba62a2a59c71ecb52afc85478ee264eb38d94a966f9794ea15",
+          "content": "# Combined candidate: ADown + AlignedFusion + standard detector. Train with --box-iou eiou.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, ADown, [256]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, ADown, [512]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, AlignedFusion, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, AlignedFusion, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 11], 1, AlignedFusion, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, AlignedFusion, [1024]]\n  - [[13, 15, 17], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m1.yaml",
+          "sha256": "134f9aff356bd23156f07128681074c628e5398cb851add9c82356618ee9c2a9",
+          "content": "# M1 candidate: ADown detail-preserving downsampling in the P2-P4 backbone stages.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, ADown, [256]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, ADown, [512]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m2.yaml",
+          "sha256": "8aacd1ea7de684d70452233b9c8e3d71b1173ec9359cd3c85358bf0fef9a552a",
+          "content": "# M2 candidate: pair-guided deformable alignment before cross-scale fusion.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, AlignedFusion, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, AlignedFusion, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 11], 1, AlignedFusion, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, AlignedFusion, [1024]]\n  - [[13, 15, 17], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m3.yaml",
+          "sha256": "23d7905e0bb0ac518d24cf22316a2d7c468cdd736ae0bd3d2bc5ab81f728c270",
+          "content": "# M3 candidate architecture: standard YOLOv8n detector with EIoU selected at training time.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        }
+      ]
+    },
+    {
+      "archive": "tmp/round3_code_auto.tar.gz",
+      "members": [
+        {
+          "name": "ultralytics/utils/loss.py",
+          "sha256": "f79f0843e35eb03aad856e77e80b8e1c4216643fd5a8b9e2d5aaefd60cb04238",
+          "focal_eiou_branch": null,
+          "bbox_loss_forward": "def forward(\r\n        self,\r\n        pred_dist: torch.Tensor,\r\n        pred_bboxes: torch.Tensor,\r\n        anchor_points: torch.Tensor,\r\n        target_bboxes: torch.Tensor,\r\n        target_scores: torch.Tensor,\r\n        target_scores_sum: torch.Tensor,\r\n        fg_mask: torch.Tensor,\r\n        imgsz: torch.Tensor,\r\n        stride: torch.Tensor,\r\n    ) -> tuple[torch.Tensor, torch.Tensor]:\r\n        \"\"\"Compute CIoU and DFL (or L1 when reg_max <= 1) losses for bounding boxes.\"\"\"\r\n        fg_mask = fg_mask.nonzero(as_tuple=True)  # index once; long-index gathers and their backward do not sync\r\n        weight = target_scores[fg_mask].sum(-1, keepdim=True)\r\n        if self.iou_type == \"eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n        else:\r\n            iou = bbox_iou(pred_bboxes[fg_mask], target_bboxes[fg_mask], xywh=False, CIoU=True)\r\n        loss_iou = ((1.0 - iou) * weight).sum() / target_scores_sum\r\n\r\n        # DFL loss\r\n        if self.dfl_loss:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes, self.dfl_loss.reg_max - 1)\r\n            loss_dfl = self.dfl_loss(pred_dist[fg_mask].view(-1, self.dfl_loss.reg_max), target_ltrb[fg_mask]) * weight\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n        else:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes)\r\n            # normalize ltrb by image size\r\n            target_ltrb = target_ltrb * stride\r\n            target_ltrb[..., 0::2] /= imgsz[1]\r\n            target_ltrb[..., 1::2] /= imgsz[0]\r\n            pred_dist = pred_dist * stride\r\n            pred_dist[..., 0::2] /= imgsz[1]\r\n            pred_dist[..., 1::2] /= imgsz[0]\r\n            loss_dfl = (\r\n                F.l1_loss(pred_dist[fg_mask], target_ltrb[fg_mask], reduction=\"none\").mean(-1, keepdim=True) * weight\r\n            )\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n\r\n        return loss_iou, loss_dfl"
+        },
+        {
+          "name": "ultralytics/models/utils/loss.py",
+          "sha256": "b9cbfed4a8108c4c07fde8b52afb6e5e10f6177b2cab48b808595b7892f77b31",
+          "focal_eiou_branch": null,
+          "bbox_loss_forward": null
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-full.yaml",
+          "sha256": "cf535ba520f614ba62a2a59c71ecb52afc85478ee264eb38d94a966f9794ea15",
+          "content": "# Combined candidate: ADown + AlignedFusion + standard detector. Train with --box-iou eiou.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, ADown, [256]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, ADown, [512]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, AlignedFusion, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, AlignedFusion, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 11], 1, AlignedFusion, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, AlignedFusion, [1024]]\n  - [[13, 15, 17], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m1.yaml",
+          "sha256": "134f9aff356bd23156f07128681074c628e5398cb851add9c82356618ee9c2a9",
+          "content": "# M1 candidate: ADown detail-preserving downsampling in the P2-P4 backbone stages.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, ADown, [256]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, ADown, [512]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m2.yaml",
+          "sha256": "8aacd1ea7de684d70452233b9c8e3d71b1173ec9359cd3c85358bf0fef9a552a",
+          "content": "# M2 candidate: pair-guided deformable alignment before cross-scale fusion.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, AlignedFusion, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, AlignedFusion, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 11], 1, AlignedFusion, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, AlignedFusion, [1024]]\n  - [[13, 15, 17], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m3.yaml",
+          "sha256": "23d7905e0bb0ac518d24cf22316a2d7c468cdd736ae0bd3d2bc5ab81f728c270",
+          "content": "# M3 candidate architecture: standard YOLOv8n detector with EIoU selected at training time.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        }
+      ]
+    },
+    {
+      "archive": "tmp/round4_code_auto.tar.gz",
+      "members": [
+        {
+          "name": "ultralytics/utils/loss.py",
+          "sha256": "ba1c17c4b71eaa86d82b68325f9e73621b8476c7fedc0cb6e045bdcdc3fb40ef",
+          "focal_eiou_branch": "elif self.iou_type == \"focal_eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n            iou = 1.0 - (1.0 - iou).clamp(min=0.0).pow(0.5)\r",
+          "bbox_loss_forward": "def forward(\r\n        self,\r\n        pred_dist: torch.Tensor,\r\n        pred_bboxes: torch.Tensor,\r\n        anchor_points: torch.Tensor,\r\n        target_bboxes: torch.Tensor,\r\n        target_scores: torch.Tensor,\r\n        target_scores_sum: torch.Tensor,\r\n        fg_mask: torch.Tensor,\r\n        imgsz: torch.Tensor,\r\n        stride: torch.Tensor,\r\n    ) -> tuple[torch.Tensor, torch.Tensor]:\r\n        \"\"\"Compute CIoU and DFL (or L1 when reg_max <= 1) losses for bounding boxes.\"\"\"\r\n        fg_mask = fg_mask.nonzero(as_tuple=True)  # index once; long-index gathers and their backward do not sync\r\n        weight = target_scores[fg_mask].sum(-1, keepdim=True)\r\n        if self.iou_type == \"eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n        elif self.iou_type == \"focal_eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n            iou = 1.0 - (1.0 - iou).clamp(min=0.0).pow(0.5)\r\n        else:\r\n            iou = bbox_iou(pred_bboxes[fg_mask], target_bboxes[fg_mask], xywh=False, CIoU=True)\r\n        loss_iou = ((1.0 - iou) * weight).sum() / target_scores_sum\r\n\r\n        # DFL loss\r\n        if self.dfl_loss:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes, self.dfl_loss.reg_max - 1)\r\n            loss_dfl = self.dfl_loss(pred_dist[fg_mask].view(-1, self.dfl_loss.reg_max), target_ltrb[fg_mask]) * weight\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n        else:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes)\r\n            # normalize ltrb by image size\r\n            target_ltrb = target_ltrb * stride\r\n            target_ltrb[..., 0::2] /= imgsz[1]\r\n            target_ltrb[..., 1::2] /= imgsz[0]\r\n            pred_dist = pred_dist * stride\r\n            pred_dist[..., 0::2] /= imgsz[1]\r\n            pred_dist[..., 1::2] /= imgsz[0]\r\n            loss_dfl = (\r\n                F.l1_loss(pred_dist[fg_mask], target_ltrb[fg_mask], reduction=\"none\").mean(-1, keepdim=True) * weight\r\n            )\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n\r\n        return loss_iou, loss_dfl"
+        },
+        {
+          "name": "ultralytics/models/utils/loss.py",
+          "sha256": "b9cbfed4a8108c4c07fde8b52afb6e5e10f6177b2cab48b808595b7892f77b31",
+          "focal_eiou_branch": null,
+          "bbox_loss_forward": null
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-full.yaml",
+          "sha256": "2f2bbbb0d834c5dc49f762023d6906c86e52271a8243f1bed9f8a0d333bb69d1",
+          "content": "# Combined candidate: C2fCIB P3/P4 + C2fPSA P4/P5 + Focal-EIoU.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2fCIB, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2fPSA, [512, 0.5]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2fPSA, [1024, 0.5]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m1.yaml",
+          "sha256": "12177e141375d397eba2af9c13863a29dd068a5ac6e5b406823bde1f74b8b4f8",
+          "content": "# M1 candidate: Compact Inverted Blocks in P3/P4 feature extraction.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2fCIB, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2fCIB, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m2.yaml",
+          "sha256": "cd5f365cca24546c6d69bc741714cd9c18b4fb520e2b5ae8b961ce87b93cc3e5",
+          "content": "# M2 candidate: Partial Self-Attention C2f blocks at P4/P5.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2fPSA, [512, 0.5]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2fPSA, [1024, 0.5]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m3.yaml",
+          "sha256": "23d7905e0bb0ac518d24cf22316a2d7c468cdd736ae0bd3d2bc5ab81f728c270",
+          "content": "# M3 candidate architecture: standard YOLOv8n detector with EIoU selected at training time.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        }
+      ]
+    },
+    {
+      "archive": "tmp/round5_code_auto.tar.gz",
+      "members": [
+        {
+          "name": "ultralytics/utils/loss.py",
+          "sha256": "ba1c17c4b71eaa86d82b68325f9e73621b8476c7fedc0cb6e045bdcdc3fb40ef",
+          "focal_eiou_branch": "elif self.iou_type == \"focal_eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n            iou = 1.0 - (1.0 - iou).clamp(min=0.0).pow(0.5)\r",
+          "bbox_loss_forward": "def forward(\r\n        self,\r\n        pred_dist: torch.Tensor,\r\n        pred_bboxes: torch.Tensor,\r\n        anchor_points: torch.Tensor,\r\n        target_bboxes: torch.Tensor,\r\n        target_scores: torch.Tensor,\r\n        target_scores_sum: torch.Tensor,\r\n        fg_mask: torch.Tensor,\r\n        imgsz: torch.Tensor,\r\n        stride: torch.Tensor,\r\n    ) -> tuple[torch.Tensor, torch.Tensor]:\r\n        \"\"\"Compute CIoU and DFL (or L1 when reg_max <= 1) losses for bounding boxes.\"\"\"\r\n        fg_mask = fg_mask.nonzero(as_tuple=True)  # index once; long-index gathers and their backward do not sync\r\n        weight = target_scores[fg_mask].sum(-1, keepdim=True)\r\n        if self.iou_type == \"eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n        elif self.iou_type == \"focal_eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n            iou = 1.0 - (1.0 - iou).clamp(min=0.0).pow(0.5)\r\n        else:\r\n            iou = bbox_iou(pred_bboxes[fg_mask], target_bboxes[fg_mask], xywh=False, CIoU=True)\r\n        loss_iou = ((1.0 - iou) * weight).sum() / target_scores_sum\r\n\r\n        # DFL loss\r\n        if self.dfl_loss:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes, self.dfl_loss.reg_max - 1)\r\n            loss_dfl = self.dfl_loss(pred_dist[fg_mask].view(-1, self.dfl_loss.reg_max), target_ltrb[fg_mask]) * weight\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n        else:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes)\r\n            # normalize ltrb by image size\r\n            target_ltrb = target_ltrb * stride\r\n            target_ltrb[..., 0::2] /= imgsz[1]\r\n            target_ltrb[..., 1::2] /= imgsz[0]\r\n            pred_dist = pred_dist * stride\r\n            pred_dist[..., 0::2] /= imgsz[1]\r\n            pred_dist[..., 1::2] /= imgsz[0]\r\n            loss_dfl = (\r\n                F.l1_loss(pred_dist[fg_mask], target_ltrb[fg_mask], reduction=\"none\").mean(-1, keepdim=True) * weight\r\n            )\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n\r\n        return loss_iou, loss_dfl"
+        },
+        {
+          "name": "ultralytics/models/utils/loss.py",
+          "sha256": "b9cbfed4a8108c4c07fde8b52afb6e5e10f6177b2cab48b808595b7892f77b31",
+          "focal_eiou_branch": null,
+          "bbox_loss_forward": null
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-full.yaml",
+          "sha256": "7f46da1c5b0bb43bae84e0543a62d1a94b839b5be0cee9d648f07e409d33ea8b",
+          "content": "# Combined candidate: C2fDSC + DySampleUp + Focal-EIoU.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2fDSC, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2fDSC, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, DySampleUp, [1024]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, DySampleUp, [512]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m1.yaml",
+          "sha256": "7b908ae26d86f3bfe8593582c01abb1af75fe72d80f66eb9ada4b72dd2fab595",
+          "content": "# M1 candidate: depthwise-separable C2f in P3/P4 feature extraction.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2fDSC, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2fDSC, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m2.yaml",
+          "sha256": "fa0309e09719eaf924806bc35d500d2d15c225c5d18c8e5c91b47be523171f80",
+          "content": "# M2 candidate: content-aware DySample upsampling in the neck.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, DySampleUp, [1024]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, DySampleUp, [512]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m3.yaml",
+          "sha256": "23d7905e0bb0ac518d24cf22316a2d7c468cdd736ae0bd3d2bc5ab81f728c270",
+          "content": "# M3 candidate architecture: standard YOLOv8n detector with EIoU selected at training time.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        }
+      ]
+    },
+    {
+      "archive": "tmp/round6_code_auto.tar.gz",
+      "members": [
+        {
+          "name": "ultralytics/utils/loss.py",
+          "sha256": "38eb0ba6c76b84664e2cb23377779c4dccf547caa6bda0e328f28ddb42d84629",
+          "focal_eiou_branch": "elif self.iou_type == \"focal_eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n            iou = 1.0 - (1.0 - iou).clamp(min=0.0).pow(0.5)\r",
+          "bbox_loss_forward": "def forward(\r\n        self,\r\n        pred_dist: torch.Tensor,\r\n        pred_bboxes: torch.Tensor,\r\n        anchor_points: torch.Tensor,\r\n        target_bboxes: torch.Tensor,\r\n        target_scores: torch.Tensor,\r\n        target_scores_sum: torch.Tensor,\r\n        fg_mask: torch.Tensor,\r\n        imgsz: torch.Tensor,\r\n        stride: torch.Tensor,\r\n    ) -> tuple[torch.Tensor, torch.Tensor]:\r\n        \"\"\"Compute CIoU and DFL (or L1 when reg_max <= 1) losses for bounding boxes.\"\"\"\r\n        fg_mask = fg_mask.nonzero(as_tuple=True)  # index once; long-index gathers and their backward do not sync\r\n        weight = target_scores[fg_mask].sum(-1, keepdim=True)\r\n        if self.iou_type == \"eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n        elif self.iou_type == \"focal_eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n            iou = 1.0 - (1.0 - iou).clamp(min=0.0).pow(0.5)\r\n        else:\r\n            iou = bbox_iou(pred_bboxes[fg_mask], target_bboxes[fg_mask], xywh=False, CIoU=True)\r\n        loss_iou = ((1.0 - iou) * weight).sum() / target_scores_sum\r\n\r\n        # DFL loss\r\n        if self.dfl_loss:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes, self.dfl_loss.reg_max - 1)\r\n            loss_dfl = self.dfl_loss(pred_dist[fg_mask].view(-1, self.dfl_loss.reg_max), target_ltrb[fg_mask]) * weight\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n        else:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes)\r\n            # normalize ltrb by image size\r\n            target_ltrb = target_ltrb * stride\r\n            target_ltrb[..., 0::2] /= imgsz[1]\r\n            target_ltrb[..., 1::2] /= imgsz[0]\r\n            pred_dist = pred_dist * stride\r\n            pred_dist[..., 0::2] /= imgsz[1]\r\n            pred_dist[..., 1::2] /= imgsz[0]\r\n            loss_dfl = (\r\n                F.l1_loss(pred_dist[fg_mask], target_ltrb[fg_mask], reduction=\"none\").mean(-1, keepdim=True) * weight\r\n            )\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n\r\n        return loss_iou, loss_dfl"
+        },
+        {
+          "name": "ultralytics/models/utils/loss.py",
+          "sha256": "b9cbfed4a8108c4c07fde8b52afb6e5e10f6177b2cab48b808595b7892f77b31",
+          "focal_eiou_branch": null,
+          "bbox_loss_forward": null
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-full.yaml",
+          "sha256": "ae24f058d092dec9d2e2b7ba3378d3b03290c613571fcc7af20b0dc5ae878b18",
+          "content": "# Combined candidate: C2fDSC + DySampleUp + ForegroundGuidedDetect + Focal-EIoU.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2fDSC, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2fDSC, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, DySampleUp, [1024]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, DySampleUp, [512]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, ForegroundGuidedDetect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m1.yaml",
+          "sha256": "b9972713ff9a60643858e4f2758c884bb9f560779062da5744b616297b32138e",
+          "content": "# M1 candidate: foreground-guided detection head with box-derived foreground supervision.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, ForegroundGuidedDetect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m2.yaml",
+          "sha256": "32dd7647ef4d89462596eb7a76b87bd7a3e4981b352afa498e03e12cae58d42f",
+          "content": "# M2 candidate: C2fDSC feature extraction plus DySample upsampling.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2fDSC, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2fDSC, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, DySampleUp, [1024]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, DySampleUp, [512]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m3.yaml",
+          "sha256": "23d7905e0bb0ac518d24cf22316a2d7c468cdd736ae0bd3d2bc5ab81f728c270",
+          "content": "# M3 candidate architecture: standard YOLOv8n detector with EIoU selected at training time.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        }
+      ]
+    },
+    {
+      "archive": "tmp/round7_code_auto.tar.gz",
+      "members": [
+        {
+          "name": "ultralytics/utils/loss.py",
+          "sha256": "38eb0ba6c76b84664e2cb23377779c4dccf547caa6bda0e328f28ddb42d84629",
+          "focal_eiou_branch": "elif self.iou_type == \"focal_eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n            iou = 1.0 - (1.0 - iou).clamp(min=0.0).pow(0.5)\r",
+          "bbox_loss_forward": "def forward(\r\n        self,\r\n        pred_dist: torch.Tensor,\r\n        pred_bboxes: torch.Tensor,\r\n        anchor_points: torch.Tensor,\r\n        target_bboxes: torch.Tensor,\r\n        target_scores: torch.Tensor,\r\n        target_scores_sum: torch.Tensor,\r\n        fg_mask: torch.Tensor,\r\n        imgsz: torch.Tensor,\r\n        stride: torch.Tensor,\r\n    ) -> tuple[torch.Tensor, torch.Tensor]:\r\n        \"\"\"Compute CIoU and DFL (or L1 when reg_max <= 1) losses for bounding boxes.\"\"\"\r\n        fg_mask = fg_mask.nonzero(as_tuple=True)  # index once; long-index gathers and their backward do not sync\r\n        weight = target_scores[fg_mask].sum(-1, keepdim=True)\r\n        if self.iou_type == \"eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n        elif self.iou_type == \"focal_eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n            iou = 1.0 - (1.0 - iou).clamp(min=0.0).pow(0.5)\r\n        else:\r\n            iou = bbox_iou(pred_bboxes[fg_mask], target_bboxes[fg_mask], xywh=False, CIoU=True)\r\n        loss_iou = ((1.0 - iou) * weight).sum() / target_scores_sum\r\n\r\n        # DFL loss\r\n        if self.dfl_loss:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes, self.dfl_loss.reg_max - 1)\r\n            loss_dfl = self.dfl_loss(pred_dist[fg_mask].view(-1, self.dfl_loss.reg_max), target_ltrb[fg_mask]) * weight\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n        else:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes)\r\n            # normalize ltrb by image size\r\n            target_ltrb = target_ltrb * stride\r\n            target_ltrb[..., 0::2] /= imgsz[1]\r\n            target_ltrb[..., 1::2] /= imgsz[0]\r\n            pred_dist = pred_dist * stride\r\n            pred_dist[..., 0::2] /= imgsz[1]\r\n            pred_dist[..., 1::2] /= imgsz[0]\r\n            loss_dfl = (\r\n                F.l1_loss(pred_dist[fg_mask], target_ltrb[fg_mask], reduction=\"none\").mean(-1, keepdim=True) * weight\r\n            )\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n\r\n        return loss_iou, loss_dfl"
+        },
+        {
+          "name": "ultralytics/models/utils/loss.py",
+          "sha256": "b9cbfed4a8108c4c07fde8b52afb6e5e10f6177b2cab48b808595b7892f77b31",
+          "focal_eiou_branch": null,
+          "bbox_loss_forward": null
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-full.yaml",
+          "sha256": "ae24f058d092dec9d2e2b7ba3378d3b03290c613571fcc7af20b0dc5ae878b18",
+          "content": "# Combined candidate: C2fDSC + DySampleUp + ForegroundGuidedDetect + Focal-EIoU.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2fDSC, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2fDSC, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, DySampleUp, [1024]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, DySampleUp, [512]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, ForegroundGuidedDetect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m1.yaml",
+          "sha256": "b9972713ff9a60643858e4f2758c884bb9f560779062da5744b616297b32138e",
+          "content": "# M1 candidate: foreground-guided detection head with box-derived foreground supervision.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, ForegroundGuidedDetect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m2.yaml",
+          "sha256": "32dd7647ef4d89462596eb7a76b87bd7a3e4981b352afa498e03e12cae58d42f",
+          "content": "# M2 candidate: C2fDSC feature extraction plus DySample upsampling.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2fDSC, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2fDSC, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, DySampleUp, [1024]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, DySampleUp, [512]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m3.yaml",
+          "sha256": "23d7905e0bb0ac518d24cf22316a2d7c468cdd736ae0bd3d2bc5ab81f728c270",
+          "content": "# M3 candidate architecture: standard YOLOv8n detector with EIoU selected at training time.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        }
+      ]
+    },
+    {
+      "archive": "tmp/round8_code_auto.tar.gz",
+      "members": [
+        {
+          "name": "ultralytics/utils/loss.py",
+          "sha256": "38eb0ba6c76b84664e2cb23377779c4dccf547caa6bda0e328f28ddb42d84629",
+          "focal_eiou_branch": "elif self.iou_type == \"focal_eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n            iou = 1.0 - (1.0 - iou).clamp(min=0.0).pow(0.5)\r",
+          "bbox_loss_forward": "def forward(\r\n        self,\r\n        pred_dist: torch.Tensor,\r\n        pred_bboxes: torch.Tensor,\r\n        anchor_points: torch.Tensor,\r\n        target_bboxes: torch.Tensor,\r\n        target_scores: torch.Tensor,\r\n        target_scores_sum: torch.Tensor,\r\n        fg_mask: torch.Tensor,\r\n        imgsz: torch.Tensor,\r\n        stride: torch.Tensor,\r\n    ) -> tuple[torch.Tensor, torch.Tensor]:\r\n        \"\"\"Compute CIoU and DFL (or L1 when reg_max <= 1) losses for bounding boxes.\"\"\"\r\n        fg_mask = fg_mask.nonzero(as_tuple=True)  # index once; long-index gathers and their backward do not sync\r\n        weight = target_scores[fg_mask].sum(-1, keepdim=True)\r\n        if self.iou_type == \"eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n        elif self.iou_type == \"focal_eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n            iou = 1.0 - (1.0 - iou).clamp(min=0.0).pow(0.5)\r\n        else:\r\n            iou = bbox_iou(pred_bboxes[fg_mask], target_bboxes[fg_mask], xywh=False, CIoU=True)\r\n        loss_iou = ((1.0 - iou) * weight).sum() / target_scores_sum\r\n\r\n        # DFL loss\r\n        if self.dfl_loss:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes, self.dfl_loss.reg_max - 1)\r\n            loss_dfl = self.dfl_loss(pred_dist[fg_mask].view(-1, self.dfl_loss.reg_max), target_ltrb[fg_mask]) * weight\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n        else:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes)\r\n            # normalize ltrb by image size\r\n            target_ltrb = target_ltrb * stride\r\n            target_ltrb[..., 0::2] /= imgsz[1]\r\n            target_ltrb[..., 1::2] /= imgsz[0]\r\n            pred_dist = pred_dist * stride\r\n            pred_dist[..., 0::2] /= imgsz[1]\r\n            pred_dist[..., 1::2] /= imgsz[0]\r\n            loss_dfl = (\r\n                F.l1_loss(pred_dist[fg_mask], target_ltrb[fg_mask], reduction=\"none\").mean(-1, keepdim=True) * weight\r\n            )\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n\r\n        return loss_iou, loss_dfl"
+        },
+        {
+          "name": "ultralytics/models/utils/loss.py",
+          "sha256": "b9cbfed4a8108c4c07fde8b52afb6e5e10f6177b2cab48b808595b7892f77b31",
+          "focal_eiou_branch": null,
+          "bbox_loss_forward": null
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-full.yaml",
+          "sha256": "6ab66ceb7fe0d23930b09c201650d5e8a334d06a30fba0c39888165698126c4b",
+          "content": "# Combined candidate: C2PSA after SPPF, with distillation and Focal-EIoU applied at training time.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n  - [-1, 1, C2PSA, [1024, 0.5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 13], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 10], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[16, 19, 22], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m1.yaml",
+          "sha256": "36582c61992b08a4506f747ce4f60b7471cd8172d07b048102ad54006e599ece",
+          "content": "# M1 candidate: YOLOv8n student for knowledge distillation from YOLOv8s.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m2.yaml",
+          "sha256": "a5c7052cb3ea6c1378c9d7480334091db6864ec38e29ec9181817f6bc3ec22a8",
+          "content": "# M2 candidate: partial self-attention after SPPF.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n  - [-1, 1, C2PSA, [1024, 0.5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 13], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 10], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[16, 19, 22], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m3.yaml",
+          "sha256": "23d7905e0bb0ac518d24cf22316a2d7c468cdd736ae0bd3d2bc5ab81f728c270",
+          "content": "# M3 candidate architecture: standard YOLOv8n detector with EIoU selected at training time.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        }
+      ]
+    },
+    {
+      "archive": "tmp/round9_code_auto.tar.gz",
+      "members": [
+        {
+          "name": "ultralytics/utils/loss.py",
+          "sha256": "1a70dc609e57122010da89ee2303649e666835dad36c32afdcf56b336df0e6f0",
+          "focal_eiou_branch": "elif self.iou_type == \"focal_eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n            iou = 1.0 - (1.0 - iou).clamp(min=0.0).pow(0.5)\r",
+          "bbox_loss_forward": "def forward(\r\n        self,\r\n        pred_dist: torch.Tensor,\r\n        pred_bboxes: torch.Tensor,\r\n        anchor_points: torch.Tensor,\r\n        target_bboxes: torch.Tensor,\r\n        target_scores: torch.Tensor,\r\n        target_scores_sum: torch.Tensor,\r\n        fg_mask: torch.Tensor,\r\n        imgsz: torch.Tensor,\r\n        stride: torch.Tensor,\r\n    ) -> tuple[torch.Tensor, torch.Tensor]:\r\n        \"\"\"Compute CIoU and DFL (or L1 when reg_max <= 1) losses for bounding boxes.\"\"\"\r\n        fg_mask = fg_mask.nonzero(as_tuple=True)  # index once; long-index gathers and their backward do not sync\r\n        weight = target_scores[fg_mask].sum(-1, keepdim=True)\r\n        if self.iou_type == \"eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n        elif self.iou_type == \"focal_eiou\":\r\n            iou = self.bbox_eiou(pred_bboxes[fg_mask], target_bboxes[fg_mask])\r\n            iou = 1.0 - (1.0 - iou).clamp(min=0.0).pow(0.5)\r\n        else:\r\n            iou = bbox_iou(pred_bboxes[fg_mask], target_bboxes[fg_mask], xywh=False, CIoU=True)\r\n        loss_iou = ((1.0 - iou) * weight).sum() / target_scores_sum\r\n\r\n        # DFL loss\r\n        if self.dfl_loss:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes, self.dfl_loss.reg_max - 1)\r\n            loss_dfl = self.dfl_loss(pred_dist[fg_mask].view(-1, self.dfl_loss.reg_max), target_ltrb[fg_mask]) * weight\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n        else:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes)\r\n            # normalize ltrb by image size\r\n            target_ltrb = target_ltrb * stride\r\n            target_ltrb[..., 0::2] /= imgsz[1]\r\n            target_ltrb[..., 1::2] /= imgsz[0]\r\n            pred_dist = pred_dist * stride\r\n            pred_dist[..., 0::2] /= imgsz[1]\r\n            pred_dist[..., 1::2] /= imgsz[0]\r\n            loss_dfl = (\r\n                F.l1_loss(pred_dist[fg_mask], target_ltrb[fg_mask], reduction=\"none\").mean(-1, keepdim=True) * weight\r\n            )\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n\r\n        return loss_iou, loss_dfl"
+        },
+        {
+          "name": "ultralytics/models/utils/loss.py",
+          "sha256": "b9cbfed4a8108c4c07fde8b52afb6e5e10f6177b2cab48b808595b7892f77b31",
+          "focal_eiou_branch": null,
+          "bbox_loss_forward": null
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-full.yaml",
+          "sha256": "d0c0cbf17ed2fabe215eca14dbfdcfa5b3de7a0967d576796f4bbd3dd19d0bfd",
+          "content": "# Combined candidate: VerticalC2f + ShapeAwareDetect + Focal-EIoU.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, VerticalC2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, ShapeAwareDetect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m1.yaml",
+          "sha256": "b79637259ea51deb094d84daab67813ef66360d8d75206cdf510219551cb78ed",
+          "content": "# M1 candidate: shape-aware pyramid assignment for narrow targets.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, ShapeAwareDetect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m2.yaml",
+          "sha256": "1ce24175cb75c413a251c63236988d0bf7e90b1d5c33aabad233b9622e47c2e3",
+          "content": "# M2 candidate: vertical-strip feature extraction at P3.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, VerticalC2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m3.yaml",
+          "sha256": "23d7905e0bb0ac518d24cf22316a2d7c468cdd736ae0bd3d2bc5ab81f728c270",
+          "content": "# M3 candidate architecture: standard YOLOv8n detector with EIoU selected at training time.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        }
+      ]
+    },
+    {
+      "archive": "tmp/second_round_code.tar.gz",
+      "members": [
+        {
+          "name": "ultralytics/utils/loss.py",
+          "sha256": "a1e0b18e40444a620e88d27d4c0644c9f444aababcc4b61d04e308325d30e128",
+          "focal_eiou_branch": null,
+          "bbox_loss_forward": "def forward(\r\n        self,\r\n        pred_dist: torch.Tensor,\r\n        pred_bboxes: torch.Tensor,\r\n        anchor_points: torch.Tensor,\r\n        target_bboxes: torch.Tensor,\r\n        target_scores: torch.Tensor,\r\n        target_scores_sum: torch.Tensor,\r\n        fg_mask: torch.Tensor,\r\n        imgsz: torch.Tensor,\r\n        stride: torch.Tensor,\r\n    ) -> tuple[torch.Tensor, torch.Tensor]:\r\n        \"\"\"Compute CIoU and DFL (or L1 when reg_max <= 1) losses for bounding boxes.\"\"\"\r\n        fg_mask = fg_mask.nonzero(as_tuple=True)  # index once; long-index gathers and their backward do not sync\r\n        weight = target_scores[fg_mask].sum(-1, keepdim=True)\r\n        iou = bbox_iou(pred_bboxes[fg_mask], target_bboxes[fg_mask], xywh=False, CIoU=True)\r\n        loss_iou = ((1.0 - iou) * weight).sum() / target_scores_sum\r\n\r\n        # DFL loss\r\n        if self.dfl_loss:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes, self.dfl_loss.reg_max - 1)\r\n            loss_dfl = self.dfl_loss(pred_dist[fg_mask].view(-1, self.dfl_loss.reg_max), target_ltrb[fg_mask]) * weight\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n        else:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes)\r\n            # normalize ltrb by image size\r\n            target_ltrb = target_ltrb * stride\r\n            target_ltrb[..., 0::2] /= imgsz[1]\r\n            target_ltrb[..., 1::2] /= imgsz[0]\r\n            pred_dist = pred_dist * stride\r\n            pred_dist[..., 0::2] /= imgsz[1]\r\n            pred_dist[..., 1::2] /= imgsz[0]\r\n            loss_dfl = (\r\n                F.l1_loss(pred_dist[fg_mask], target_ltrb[fg_mask], reduction=\"none\").mean(-1, keepdim=True) * weight\r\n            )\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n\r\n        return loss_iou, loss_dfl"
+        },
+        {
+          "name": "ultralytics/models/utils/loss.py",
+          "sha256": "b9cbfed4a8108c4c07fde8b52afb6e5e10f6177b2cab48b808595b7892f77b31",
+          "focal_eiou_branch": null,
+          "bbox_loss_forward": null
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-full.yaml",
+          "sha256": "1b848c61fca7e3c061a7c12cad487b9625cb46a276a9ae4bfeafdd163ee752ab",
+          "content": "# YOLOv8n with ContextC2f, AdaptiveFusion, and the small-object detection head.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, ContextC2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, ContextC2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, AdaptiveFusion, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, AdaptiveFusion, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 11], 1, AdaptiveFusion, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, AdaptiveFusion, [1024]]\n  - [[13, 15, 17], 1, SmallObjectDetect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m1.yaml",
+          "sha256": "0971108e742535ada005b85e11a7c69b043d868e0a6e73671ba6a04aba855e6d",
+          "content": "# YOLOv8n with multi-rate dilated context extraction in the P3/P4 stages.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, ContextC2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, ContextC2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, ContextC2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m2.yaml",
+          "sha256": "59a940b710c491bbb0f2821f4ab82a711446787241e74eb4b73178c60bcedecd",
+          "content": "# YOLOv8n with content-aware cross-scale AdaptiveFusion in the neck.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, AdaptiveFusion, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, AdaptiveFusion, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 11], 1, AdaptiveFusion, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, AdaptiveFusion, [1024]]\n  - [[13, 15, 17], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m3.yaml",
+          "sha256": "db651e52e7ab7dcae30b657725c2b910ada350720e66b4f3890b1571cc7a39c7",
+          "content": "# YOLOv8n with the small-object P2/P3 head refinement, scale-aware assignment, and NWD loss (M3).\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n\n  - [[15, 18, 21], 1, SmallObjectDetect, [nc]]\n"
+        }
+      ]
+    },
+    {
+      "archive": "tmp/second_round_code_final.tar.gz",
+      "members": [
+        {
+          "name": "ultralytics/utils/loss.py",
+          "sha256": "a1e0b18e40444a620e88d27d4c0644c9f444aababcc4b61d04e308325d30e128",
+          "focal_eiou_branch": null,
+          "bbox_loss_forward": "def forward(\r\n        self,\r\n        pred_dist: torch.Tensor,\r\n        pred_bboxes: torch.Tensor,\r\n        anchor_points: torch.Tensor,\r\n        target_bboxes: torch.Tensor,\r\n        target_scores: torch.Tensor,\r\n        target_scores_sum: torch.Tensor,\r\n        fg_mask: torch.Tensor,\r\n        imgsz: torch.Tensor,\r\n        stride: torch.Tensor,\r\n    ) -> tuple[torch.Tensor, torch.Tensor]:\r\n        \"\"\"Compute CIoU and DFL (or L1 when reg_max <= 1) losses for bounding boxes.\"\"\"\r\n        fg_mask = fg_mask.nonzero(as_tuple=True)  # index once; long-index gathers and their backward do not sync\r\n        weight = target_scores[fg_mask].sum(-1, keepdim=True)\r\n        iou = bbox_iou(pred_bboxes[fg_mask], target_bboxes[fg_mask], xywh=False, CIoU=True)\r\n        loss_iou = ((1.0 - iou) * weight).sum() / target_scores_sum\r\n\r\n        # DFL loss\r\n        if self.dfl_loss:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes, self.dfl_loss.reg_max - 1)\r\n            loss_dfl = self.dfl_loss(pred_dist[fg_mask].view(-1, self.dfl_loss.reg_max), target_ltrb[fg_mask]) * weight\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n        else:\r\n            target_ltrb = bbox2dist(anchor_points, target_bboxes)\r\n            # normalize ltrb by image size\r\n            target_ltrb = target_ltrb * stride\r\n            target_ltrb[..., 0::2] /= imgsz[1]\r\n            target_ltrb[..., 1::2] /= imgsz[0]\r\n            pred_dist = pred_dist * stride\r\n            pred_dist[..., 0::2] /= imgsz[1]\r\n            pred_dist[..., 1::2] /= imgsz[0]\r\n            loss_dfl = (\r\n                F.l1_loss(pred_dist[fg_mask], target_ltrb[fg_mask], reduction=\"none\").mean(-1, keepdim=True) * weight\r\n            )\r\n            loss_dfl = loss_dfl.sum() / target_scores_sum\r\n\r\n        return loss_iou, loss_dfl"
+        },
+        {
+          "name": "ultralytics/models/utils/loss.py",
+          "sha256": "b9cbfed4a8108c4c07fde8b52afb6e5e10f6177b2cab48b808595b7892f77b31",
+          "focal_eiou_branch": null,
+          "bbox_loss_forward": null
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-full.yaml",
+          "sha256": "1b848c61fca7e3c061a7c12cad487b9625cb46a276a9ae4bfeafdd163ee752ab",
+          "content": "# YOLOv8n with ContextC2f, AdaptiveFusion, and the small-object detection head.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, ContextC2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, ContextC2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, AdaptiveFusion, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, AdaptiveFusion, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 11], 1, AdaptiveFusion, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, AdaptiveFusion, [1024]]\n  - [[13, 15, 17], 1, SmallObjectDetect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m1.yaml",
+          "sha256": "0971108e742535ada005b85e11a7c69b043d868e0a6e73671ba6a04aba855e6d",
+          "content": "# YOLOv8n with multi-rate dilated context extraction in the P3/P4 stages.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, ContextC2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, ContextC2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, ContextC2f, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n  - [[15, 18, 21], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m2.yaml",
+          "sha256": "59a940b710c491bbb0f2821f4ab82a711446787241e74eb4b73178c60bcedecd",
+          "content": "# YOLOv8n with content-aware cross-scale AdaptiveFusion in the neck.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, AdaptiveFusion, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, AdaptiveFusion, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 11], 1, AdaptiveFusion, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, AdaptiveFusion, [1024]]\n  - [[13, 15, 17], 1, Detect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m2m3.yaml",
+          "sha256": "73c97754c675ae82f186a47ed7e91c2eeaa8a26a10a788f2e6854a2d6e117f95",
+          "content": "# YOLOv8n with AdaptiveFusion and the small-object detection head.\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, AdaptiveFusion, [512]]\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, AdaptiveFusion, [256]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 11], 1, AdaptiveFusion, [512]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, AdaptiveFusion, [1024]]\n  - [[13, 15, 17], 1, SmallObjectDetect, [nc]]\n"
+        },
+        {
+          "name": "ultralytics/cfg/models/v8/yolov8-small-m3.yaml",
+          "sha256": "db651e52e7ab7dcae30b657725c2b910ada350720e66b4f3890b1571cc7a39c7",
+          "content": "# YOLOv8n with the small-object P2/P3 head refinement, scale-aware assignment, and NWD loss (M3).\nnc: 1\nscales:\n  n: [0.33, 0.25, 1024]\n  s: [0.33, 0.50, 1024]\n\nbackbone:\n  - [-1, 1, Conv, [64, 3, 2]]\n  - [-1, 1, Conv, [128, 3, 2]]\n  - [-1, 3, C2f, [128, True]]\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [-1, 6, C2f, [256, True]]\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [-1, 6, C2f, [512, True]]\n  - [-1, 1, Conv, [1024, 3, 2]]\n  - [-1, 3, C2f, [1024, True]]\n  - [-1, 1, SPPF, [1024, 5]]\n\nhead:\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 6], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n\n  - [-1, 1, nn.Upsample, [None, 2, \"nearest\"]]\n  - [[-1, 4], 1, Concat, [1]]\n  - [-1, 3, C2f, [256]]\n\n  - [-1, 1, Conv, [256, 3, 2]]\n  - [[-1, 12], 1, Concat, [1]]\n  - [-1, 3, C2f, [512]]\n\n  - [-1, 1, Conv, [512, 3, 2]]\n  - [[-1, 9], 1, Concat, [1]]\n  - [-1, 3, C2f, [1024]]\n\n  - [[15, 18, 21], 1, SmallObjectDetect, [nc]]\n"
+        }
+      ]
+    }
+  ]
+}

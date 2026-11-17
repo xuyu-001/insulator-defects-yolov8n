@@ -1,0 +1,222 @@
+{
+  "submission_ready": false,
+  "sources": [
+    {
+      "id": "E001",
+      "path": "runs\\final-eval-gpu\\native\\results.csv",
+      "kind": "existing_reference_metrics",
+      "sha256": "f269e0e877e8d9e84bee3073a3662032cc4a1e8ae618a09fa660a7221411eb3b",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E002",
+      "path": "runs\\final-eval-gpu\\m2-mixcut\\results.csv",
+      "kind": "existing_reference_metrics",
+      "sha256": "eada512cb9965bdbd6d88337748f5a9b5d76311b5ca2bdb357a84f95f7b73d92",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E003",
+      "path": "runs\\three-module-v2-gpu\\round17_three_module_summary.json",
+      "kind": "training_summary",
+      "sha256": "aaddea1fdc1ce538e766d8761851c4b0b048e46c8dd73e5f15be2022abeb776f",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E004",
+      "path": "runs\\three-module-v2-gpu\\runs-v19\\round17-m1m2-rfc2f-seed0\\results.csv",
+      "kind": "training_metrics",
+      "sha256": "19d46c52731b25f943aff80b5b434881db3785e8e73672ce11e05707fb37f49c",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E005",
+      "path": "runs\\three-module-v2-gpu\\runs-v19\\round17-m2m3-maskgate-seed0\\results.csv",
+      "kind": "training_metrics",
+      "sha256": "9dc39398d470bd72ad0244eb148bf4962a3f1526830e41362c43def2142ae189",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E006",
+      "path": "runs\\three-module-v2-gpu\\runs-v19\\round17-m1m2m3-rfc2f-maskgate-seed0\\results.csv",
+      "kind": "training_metrics",
+      "sha256": "4ba07d9341b6ede93abb6df18745d0e6fae73cae20a80f57c6fb0c4e46716c66",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E007",
+      "path": "runs\\three-module-v2-gpu\\round18_residual_m1_summary.json",
+      "kind": "training_summary",
+      "sha256": "7399cd9d316b0f6feb23626951d145a1f22378e229d10d4f5fc2b3f068fc4656",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E008",
+      "path": "runs\\three-module-v2-gpu\\runs-v20\\round18-m1m2-rfc2f-residual-seed0\\results.csv",
+      "kind": "training_metrics",
+      "sha256": "c76db03d1c0a0cc8faa4946ec546f19ace24bce794bd1c3d6e64c604cb589896",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E009",
+      "path": "runs\\three-module-v2-gpu\\runs-v20\\round18-m3-maskgate-seed0\\results.csv",
+      "kind": "training_metrics",
+      "sha256": "d48d2873692d0ea2a65d735b3116482220d15aae240ac748039e2a165087686d",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E010",
+      "path": "runs\\three-module-v2-gpu\\runs-v20\\round18-m1m2m3-rfc2f-residual-maskgate-seed0\\results.csv",
+      "kind": "training_metrics",
+      "sha256": "b1ac52c9b3bdc7fb79c9d865c5a4ca5b353a05afae3353b5b424529fe25b2b34",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E011",
+      "path": "runs\\three-module-v2-gpu\\round19_rdcn_summary.json",
+      "kind": "training_summary",
+      "sha256": "dd07b168cb5b898a44214043cf54efe1e4a1f327d3a12e63779b70e6ffb0dc61",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E012",
+      "path": "runs\\three-module-v2-gpu\\runs-v21\\round19-m1m2-rdcn-seed0\\results.csv",
+      "kind": "training_metrics",
+      "sha256": "69e048373ef90775a61cbf9d62e09f0cefa5416c37efa8a8ca3525d4beb4553d",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E013",
+      "path": "runs\\three-module-v2-gpu\\runs-v21\\round19-m1m2m3-rdcn-maskgate-seed0\\results.csv",
+      "kind": "training_metrics",
+      "sha256": "abd83329ba9c85c181e254fb8cb08d70583a0505cfe6045d0ccc354f836a1d3c",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E014",
+      "path": "runs\\three-module-v2-gpu\\round20_maskaux_summary.json",
+      "kind": "training_summary",
+      "sha256": "368aa927bf6453cd0ceadd6dd4731ca18e4e5188dd578f47ac41cf708f9fb974",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E015",
+      "path": "runs\\three-module-v2-gpu\\runs-v22\\round20-m3-maskaux-seed0\\results.csv",
+      "kind": "training_metrics",
+      "sha256": "e54cd94c39f7529b073605c722630dcb2aeabea2c0f66e705c41c92182fb5915",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E016",
+      "path": "runs\\three-module-v2-gpu\\runs-v22\\round20-m2m3-maskaux-seed0\\results.csv",
+      "kind": "training_metrics",
+      "sha256": "35818baf0d112278eedb703d3c43536c38b5627ce0b20d615e0a5e1942811ae1",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E017",
+      "path": "runs\\three-module-v2-gpu\\runs-v22\\round20-m1m2m3-rdcn-maskaux-seed0\\results.csv",
+      "kind": "training_metrics",
+      "sha256": "00f607a97f6dfc6c0438c6a289606bf23272bad80cefe0976c158c3d01cd91e7",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E018",
+      "path": "runs\\three-module-v2-gpu\\round17_benchmark.json",
+      "kind": "gpu_forward_benchmark",
+      "sha256": "3ae561e51d6b4ac9620a170df599032043cc2c1f42aafb01041b45b6a1062c73",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E019",
+      "path": "runs\\three-module-v2-gpu\\round18_benchmark.json",
+      "kind": "gpu_forward_benchmark",
+      "sha256": "047ab588fde57f6bd8ecfe08ce08808405e3d7b34ee26f7532a01990653fb93a",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E020",
+      "path": "runs\\three-module-v2-gpu\\round19_round20_benchmark.json",
+      "kind": "gpu_forward_benchmark",
+      "sha256": "63aa8c9fae64a0e59152227f83daa828caedfaa86a1448a349ae97e0b02f1992",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E021",
+      "path": "云端训练包\\dataset\\annotations\\coco\\instances_train.json",
+      "kind": "dataset_annotations",
+      "sha256": "9bd599817060f8cfe13e73d099c0781acd27f6eaba77d1988d1f17c9b2e7bc9e",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E022",
+      "path": "云端训练包\\dataset\\annotations\\coco\\instances_test.json",
+      "kind": "dataset_annotations",
+      "sha256": "8a3759b32fff88a330efb8232fe1c70f206afb156e7135f527608373b971c8cf",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E023",
+      "path": "修改附件\\ultralytics-yolov8\\ultralytics\\nn\\modules\\block.py",
+      "kind": "implementation",
+      "sha256": "923ce0e524ebd524e2f930e1d7d9cd77252aa033074c131430d6c1539cf3cbe3",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E024",
+      "path": "修改附件\\ultralytics-yolov8\\ultralytics\\nn\\modules\\head.py",
+      "kind": "implementation",
+      "sha256": "a6f4ee19e07116cbe0c34079aef17af419853ff8a71d2c4506c8426717b958b9",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E025",
+      "path": "修改附件\\ultralytics-yolov8\\ultralytics\\utils\\loss.py",
+      "kind": "implementation",
+      "sha256": "5fdde324a863497c2e574b1150dc8f7f8af17946c86d31ef921658e9fe355fa2",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E026",
+      "path": "修改附件\\ultralytics-yolov8\\ultralytics\\data\\augment.py",
+      "kind": "implementation",
+      "sha256": "0677af61ff9ed6a57d64e92c3c802d5c69542c29dcf0f072c9880ac85b35c6b7",
+      "machine_checked": true,
+      "human_verification": "pending"
+    },
+    {
+      "id": "E027",
+      "path": "datasets\\UVInsDet\\README.md",
+      "kind": "dataset_description",
+      "sha256": "682f1622f422002fb8024a9ca438ee473bc42e29403ac2cdfcbc52be666cb1b4",
+      "machine_checked": true,
+      "human_verification": "pending"
+    }
+  ],
+  "verification_note": "Machine checked against local original files; accountable human review pending."
+}

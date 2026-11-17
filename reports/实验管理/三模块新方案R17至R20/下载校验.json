@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "files": [
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v19\\round17-m1m2-rfc2f-seed0\\weights\\best.pt",
+      "sha256": "b431360d7ca3628358808366be2bf5325696b416ea613ffe90d619ef8d9d17d9"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v19\\round17-m2m3-maskgate-seed0\\weights\\best.pt",
+      "sha256": "aa0b994a6d05bbab9d517c06090c4f0ba01add16d375e704ed014d496b38ebc2"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v19\\round17-m1m2m3-rfc2f-maskgate-seed0\\weights\\best.pt",
+      "sha256": "30744749172ae33661d96ef209db054b5e041b2900af13e170492c83da219940"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v20\\round18-m1m2-rfc2f-residual-seed0\\weights\\best.pt",
+      "sha256": "5894e9defe86a0a6781febe6d6cccec20bafc2290d9775ef43985e8e565aff17"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v20\\round18-m3-maskgate-seed0\\weights\\best.pt",
+      "sha256": "c126bff78aedb50163221f91a7690f2ae308317e5382b68a2728c120391b36ff"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v20\\round18-m1m2m3-rfc2f-residual-maskgate-seed0\\weights\\best.pt",
+      "sha256": "4207e56c6f2f32211118c7231874867586fc0520f45479dd9201722f10b019b8"
+    },
+    {
+      "file": "runs\\round17-round18-delivery.tar.gz",
+      "sha256": "b4540c99783f913b0932ef6e490ba87e868f9a70f6705dbc7c3491b7313f5e74"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v21\\round19-m1m2-rdcn-seed0\\weights\\best.pt",
+      "sha256": "efdd8421a4bb1f6bd6dfc4ea97e7f5582eb8ebe02c6d966384dd8857975b0c1b"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v21\\round19-m1m2-rdcn-seed0\\weights\\last.pt",
+      "sha256": "e45eae690a3cfac9e789820d08972bfd1f2bc83ca93e10402ad685643887ec31"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v21\\round19-m1m2m3-rdcn-maskgate-seed0\\weights\\best.pt",
+      "sha256": "62e6241ddb5654aff52fa0f58db8a275ef07ef466d8beb7c398beb0c4f37413e"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v21\\round19-m1m2m3-rdcn-maskgate-seed0\\weights\\last.pt",
+      "sha256": "2463970a1317c27c13726e6683163d83ac264b200e1511001da4e40f45bc569f"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v22\\round20-m1m2m3-rdcn-maskaux-seed0\\weights\\best.pt",
+      "sha256": "d18d3699243ac8d3ec6becbd9e168bfc61355b5f17be176a9da30f7ecfd4d202"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v22\\round20-m1m2m3-rdcn-maskaux-seed0\\weights\\last.pt",
+      "sha256": "c5ebab3b3342a0625f439988190cb9157daa5a2e8e0b063d6bb85ba6b7be2405"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v22\\round20-m2m3-maskaux-seed0\\weights\\best.pt",
+      "sha256": "918d9fa5ad01db44e525b2c9fc533a9a73a26f4d18429ed2b670472d0aba6f63"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v22\\round20-m2m3-maskaux-seed0\\weights\\last.pt",
+      "sha256": "6a906594e6c758dab7e3b1bac154eb16ff54d89d9c9ebaa2c864ec022ad21239"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v22\\round20-m3-maskaux-seed0\\weights\\best.pt",
+      "sha256": "a147d2fb2124bb6c24023d1916667e916e08584af25ac56d76ce77cd9101ea04"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\runs-v22\\round20-m3-maskaux-seed0\\weights\\last.pt",
+      "sha256": "4224b942fb28e2213766c141b58bcf9ba827df1c5a35c45e27f8a78f68d8f092"
+    },
+    {
+      "file": "runs\\round19-round20-delivery.tar.gz",
+      "sha256": "da16059433bde90ba08a0a3c186b6d9bf4b3b2d1a3f8413af50727692f707b5f"
+    },
+    {
+      "file": "runs\\three-module-v2-gpu\\round17-round20-code.tar.gz",
+      "sha256": "3fb823579031f20b2b151cd323d2f22488f816aa16f9c2f7268d4da88e449e42"
+    }
+  ],
+  "benchmark_weight_hashes_checked": 13
+}

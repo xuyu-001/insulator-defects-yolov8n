@@ -1,0 +1,890 @@
+{
+  "checked_at_utc": "2026-11-13T09:37:47.193244+00:00",
+  "results": [
+    {
+      "kind": "paper",
+      "key": "spd",
+      "url": "https://arxiv.org/abs/2208.03641",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2208.03641",
+      "metadata": {
+        "citation_title": [
+          "No More Strided Convolutions or Pooling: A New CNN Building Block for Low-Resolution Images and Small Objects"
+        ],
+        "citation_author": [
+          "Sunkara, Raja",
+          "Luo, Tie"
+        ],
+        "citation_date": [
+          "2022/08/07"
+        ],
+        "citation_online_date": [
+          "2022/08/07"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2208.03641"
+        ],
+        "citation_arxiv_id": [
+          "2208.03641"
+        ],
+        "citation_abstract": [
+          "Convolutional neural networks (CNNs) have made resounding success in many computer vision tasks such as image classification and object detection. However, their performance degrades rapidly on tougher tasks where images are of low resolution or objects are small. In this paper, we point out that this roots in a defective yet common design in existing CNN architectures, namely the use of strided convolution and/or pooling layers, which results in a loss of fine-grained information and learning of less effective feature representations. To this end, we propose a new CNN building block called SPD-Conv in place of each strided convolution layer and each pooling layer (thus eliminates them altogether). SPD-Conv is comprised of a space-to-depth (SPD) layer followed by a non-strided convolution (Conv) layer, and can be applied in most if not all CNN architectures. We explain this new design under two most representative computer vision tasks: object detection and image classification. We then create new CNN architectures by applying SPD-Conv to YOLOv5 and ResNet, and empirically show that our approach significantly outperforms state-of-the-art deep learning models, especially on tougher tasks with low-resolution images and small objects. We have open-sourced our code at https://github.com/LabSAINT/SPD-Conv."
+        ]
+      },
+      "github_urls": [
+        "https://github.com/LabSAINT/SPD-Conv",
+        "https://github.com/LabSAINT/SPD-Conv."
+      ]
+    },
+    {
+      "kind": "paper",
+      "key": "dcn",
+      "url": "https://arxiv.org/abs/1811.11168",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1811.11168",
+      "metadata": {
+        "citation_title": [
+          "Deformable ConvNets v2: More Deformable, Better Results"
+        ],
+        "citation_author": [
+          "Zhu, Xizhou",
+          "Hu, Han",
+          "Lin, Stephen",
+          "Dai, Jifeng"
+        ],
+        "citation_date": [
+          "2018/11/27"
+        ],
+        "citation_online_date": [
+          "2018/11/28"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/1811.11168"
+        ],
+        "citation_arxiv_id": [
+          "1811.11168"
+        ],
+        "citation_abstract": [
+          "The superior performance of Deformable Convolutional Networks arises from its ability to adapt to the geometric variations of objects. Through an examination of its adaptive behavior, we observe that while the spatial support for its neural features conforms more closely than regular ConvNets to object structure, this support may nevertheless extend well beyond the region of interest, causing features to be influenced by irrelevant image content. To address this problem, we present a reformulation of Deformable ConvNets that improves its ability to focus on pertinent image regions, through increased modeling power and stronger training. The modeling power is enhanced through a more comprehensive integration of deformable convolution within the network, and by introducing a modulation mechanism that expands the scope of deformation modeling. To effectively harness this enriched modeling capability, we guide network training via a proposed feature mimicking scheme that helps the network to learn features that reflect the object focus and classification power of R-CNN features. With the proposed contributions, this new version of Deformable ConvNets yields significant performance gains over the original model and produces leading results on the COCO benchmark for object detection and instance segmentation."
+        ]
+      },
+      "github_urls": []
+    },
+    {
+      "kind": "paper",
+      "key": "nwd",
+      "url": "https://arxiv.org/abs/2110.13389",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2110.13389",
+      "metadata": {
+        "citation_title": [
+          "A Normalized Gaussian Wasserstein Distance for Tiny Object Detection"
+        ],
+        "citation_author": [
+          "Wang, Jinwang",
+          "Xu, Chang",
+          "Yang, Wen",
+          "Yu, Lei"
+        ],
+        "citation_date": [
+          "2021/10/26"
+        ],
+        "citation_online_date": [
+          "2022/06/14"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2110.13389"
+        ],
+        "citation_arxiv_id": [
+          "2110.13389"
+        ],
+        "citation_abstract": [
+          "Detecting tiny objects is a very challenging problem since a tiny object only contains a few pixels in size. We demonstrate that state-of-the-art detectors do not produce satisfactory results on tiny objects due to the lack of appearance information. Our key observation is that Intersection over Union (IoU) based metrics such as IoU itself and its extensions are very sensitive to the location deviation of the tiny objects, and drastically deteriorate the detection performance when used in anchor-based detectors. To alleviate this, we propose a new evaluation metric using Wasserstein distance for tiny object detection. Specifically, we first model the bounding boxes as 2D Gaussian distributions and then propose a new metric dubbed Normalized Wasserstein Distance (NWD) to compute the similarity between them by their corresponding Gaussian distributions. The proposed NWD metric can be easily embedded into the assignment, non-maximum suppression, and loss function of any anchor-based detector to replace the commonly used IoU metric. We evaluate our metric on a new dataset for tiny object detection (AI-TOD) in which the average object size is much smaller than existing object detection datasets. Extensive experiments show that, when equipped with NWD metric, our approach yields performance that is 6.7 AP points higher than a standard fine-tuning baseline, and 6.0 AP points higher than state-of-the-art competitors. Codes are available at: https://github.com/jwwangchn/NWD."
+        ]
+      },
+      "github_urls": [
+        "https://github.com/jwwangchn/NWD",
+        "https://github.com/jwwangchn/NWD."
+      ]
+    },
+    {
+      "kind": "paper",
+      "key": "tood",
+      "url": "https://arxiv.org/abs/2108.07755",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2108.07755",
+      "metadata": {
+        "citation_title": [
+          "TOOD: Task-aligned One-stage Object Detection"
+        ],
+        "citation_author": [
+          "Feng, Chengjian",
+          "Zhong, Yujie",
+          "Gao, Yu",
+          "Scott, Matthew R.",
+          "Huang, Weilin"
+        ],
+        "citation_date": [
+          "2021/08/17"
+        ],
+        "citation_online_date": [
+          "2021/08/28"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2108.07755"
+        ],
+        "citation_arxiv_id": [
+          "2108.07755"
+        ],
+        "citation_abstract": [
+          "One-stage object detection is commonly implemented by optimizing two sub-tasks: object classification and localization, using heads with two parallel branches, which might lead to a certain level of spatial misalignment in predictions between the two tasks. In this work, we propose a Task-aligned One-stage Object Detection (TOOD) that explicitly aligns the two tasks in a learning-based manner. First, we design a novel Task-aligned Head (T-Head) which offers a better balance between learning task-interactive and task-specific features, as well as a greater flexibility to learn the alignment via a task-aligned predictor. Second, we propose Task Alignment Learning (TAL) to explicitly pull closer (or even unify) the optimal anchors for the two tasks during training via a designed sample assignment scheme and a task-aligned loss. Extensive experiments are conducted on MS-COCO, where TOOD achieves a 51.1 AP at single-model single-scale testing. This surpasses the recent one-stage detectors by a large margin, such as ATSS (47.7 AP), GFL (48.2 AP), and PAA (49.0 AP), with fewer parameters and FLOPs. Qualitative results also demonstrate the effectiveness of TOOD for better aligning the tasks of object classification and localization. Code is available at https://github.com/fcjian/TOOD."
+        ]
+      },
+      "github_urls": [
+        "https://github.com/fcjian/TOOD",
+        "https://github.com/fcjian/TOOD."
+      ]
+    },
+    {
+      "kind": "paper",
+      "key": "deeplab",
+      "url": "https://arxiv.org/abs/1606.00915",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1606.00915",
+      "metadata": {
+        "citation_title": [
+          "DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs"
+        ],
+        "citation_author": [
+          "Chen, Liang-Chieh",
+          "Papandreou, George",
+          "Kokkinos, Iasonas",
+          "Murphy, Kevin",
+          "Yuille, Alan L."
+        ],
+        "citation_date": [
+          "2016/06/02"
+        ],
+        "citation_online_date": [
+          "2017/05/12"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/1606.00915"
+        ],
+        "citation_arxiv_id": [
+          "1606.00915"
+        ],
+        "citation_abstract": [
+          "In this work we address the task of semantic image segmentation with Deep Learning and make three main contributions that are experimentally shown to have substantial practical merit. First, we highlight convolution with upsampled filters, or 'atrous convolution', as a powerful tool in dense prediction tasks. Atrous convolution allows us to explicitly control the resolution at which feature responses are computed within Deep Convolutional Neural Networks. It also allows us to effectively enlarge the field of view of filters to incorporate larger context without increasing the number of parameters or the amount of computation. Second, we propose atrous spatial pyramid pooling (ASPP) to robustly segment objects at multiple scales. ASPP probes an incoming convolutional feature layer with filters at multiple sampling rates and effective fields-of-views, thus capturing objects as well as image context at multiple scales. Third, we improve the localization of object boundaries by combining methods from DCNNs and probabilistic graphical models. The commonly deployed combination of max-pooling and downsampling in DCNNs achieves invariance but has a toll on localization accuracy. We overcome this by combining the responses at the final DCNN layer with a fully connected Conditional Random Field (CRF), which is shown both qualitatively and quantitatively to improve localization performance. Our proposed \"DeepLab\" system sets the new state-of-art at the PASCAL VOC-2012 semantic image segmentation task, reaching 79.7% mIOU in the test set, and advances the results on three other datasets: PASCAL-Context, PASCAL-Person-Part, and Cityscapes. All of our code is made publicly available online."
+        ]
+      },
+      "github_urls": []
+    },
+    {
+      "kind": "paper",
+      "key": "yolov9",
+      "url": "https://arxiv.org/abs/2402.13616",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2402.13616",
+      "metadata": {
+        "citation_title": [
+          "YOLOv9: Learning What You Want to Learn Using Programmable Gradient Information"
+        ],
+        "citation_author": [
+          "Wang, Chien-Yao",
+          "Yeh, I-Hau",
+          "Liao, Hong-Yuan Mark"
+        ],
+        "citation_date": [
+          "2024/02/21"
+        ],
+        "citation_online_date": [
+          "2024/02/29"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2402.13616"
+        ],
+        "citation_arxiv_id": [
+          "2402.13616"
+        ],
+        "citation_abstract": [
+          "Today's deep learning methods focus on how to design the most appropriate objective functions so that the prediction results of the model can be closest to the ground truth. Meanwhile, an appropriate architecture that can facilitate acquisition of enough information for prediction has to be designed. Existing methods ignore a fact that when input data undergoes layer-by-layer feature extraction and spatial transformation, large amount of information will be lost. This paper will delve into the important issues of data loss when data is transmitted through deep networks, namely information bottleneck and reversible functions. We proposed the concept of programmable gradient information (PGI) to cope with the various changes required by deep networks to achieve multiple objectives. PGI can provide complete input information for the target task to calculate objective function, so that reliable gradient information can be obtained to update network weights. In addition, a new lightweight network architecture -- Generalized Efficient Layer Aggregation Network (GELAN), based on gradient path planning is designed. GELAN's architecture confirms that PGI has gained superior results on lightweight models. We verified the proposed GELAN and PGI on MS COCO dataset based object detection. The results show that GELAN only uses conventional convolution operators to achieve better parameter utilization than the state-of-the-art methods developed based on depth-wise convolution. PGI can be used for variety of models from lightweight to large. It can be used to obtain complete information, so that train-from-scratch models can achieve better results than state-of-the-art models pre-trained using large datasets, the comparison results are shown in Figure 1. The source codes are at: https://github.com/WongKinYiu/yolov9."
+        ]
+      },
+      "github_urls": [
+        "https://github.com/WongKinYiu/yolov9",
+        "https://github.com/WongKinYiu/yolov9."
+      ]
+    },
+    {
+      "kind": "paper",
+      "key": "yolov10",
+      "url": "https://arxiv.org/abs/2405.14458",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2405.14458",
+      "metadata": {
+        "citation_title": [
+          "YOLOv10: Real-Time End-to-End Object Detection"
+        ],
+        "citation_author": [
+          "Wang, Ao",
+          "Chen, Hui",
+          "Liu, Lihao",
+          "Chen, Kai",
+          "Lin, Zijia",
+          "Han, Jungong",
+          "Ding, Guiguang"
+        ],
+        "citation_date": [
+          "2024/05/23"
+        ],
+        "citation_online_date": [
+          "2024/10/30"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2405.14458"
+        ],
+        "citation_arxiv_id": [
+          "2405.14458"
+        ],
+        "citation_abstract": [
+          "Over the past years, YOLOs have emerged as the predominant paradigm in the field of real-time object detection owing to their effective balance between computational cost and detection performance. Researchers have explored the architectural designs, optimization objectives, data augmentation strategies, and others for YOLOs, achieving notable progress. However, the reliance on the non-maximum suppression (NMS) for post-processing hampers the end-to-end deployment of YOLOs and adversely impacts the inference latency. Besides, the design of various components in YOLOs lacks the comprehensive and thorough inspection, resulting in noticeable computational redundancy and limiting the model's capability. It renders the suboptimal efficiency, along with considerable potential for performance improvements. In this work, we aim to further advance the performance-efficiency boundary of YOLOs from both the post-processing and model architecture. To this end, we first present the consistent dual assignments for NMS-free training of YOLOs, which brings competitive performance and low inference latency simultaneously. Moreover, we introduce the holistic efficiency-accuracy driven model design strategy for YOLOs. We comprehensively optimize various components of YOLOs from both efficiency and accuracy perspectives, which greatly reduces the computational overhead and enhances the capability. The outcome of our effort is a new generation of YOLO series for real-time end-to-end object detection, dubbed YOLOv10. Extensive experiments show that YOLOv10 achieves state-of-the-art performance and efficiency across various model scales. For example, our YOLOv10-S is 1.8$\\times$ faster than RT-DETR-R18 under the similar AP on COCO, meanwhile enjoying 2.8$\\times$ smaller number of parameters and FLOPs. Compared with YOLOv9-C, YOLOv10-B has 46\\% less latency and 25\\% fewer parameters for the same performance."
+        ]
+      },
+      "github_urls": [
+        "https://github.com/THU-MIG/yolov10"
+      ]
+    },
+    {
+      "kind": "paper",
+      "key": "eiou",
+      "url": "https://arxiv.org/abs/2101.08158",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2101.08158",
+      "metadata": {
+        "citation_title": [
+          "Focal and Efficient IOU Loss for Accurate Bounding Box Regression"
+        ],
+        "citation_author": [
+          "Zhang, Yi-Fan",
+          "Ren, Weiqiang",
+          "Zhang, Zhang",
+          "Jia, Zhen",
+          "Wang, Liang",
+          "Tan, Tieniu"
+        ],
+        "citation_date": [
+          "2021/01/20"
+        ],
+        "citation_online_date": [
+          "2022/07/16"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2101.08158"
+        ],
+        "citation_arxiv_id": [
+          "2101.08158"
+        ],
+        "citation_abstract": [
+          "In object detection, bounding box regression (BBR) is a crucial step that determines the object localization performance. However, we find that most previous loss functions for BBR have two main drawbacks: (i) Both $\\ell_n$-norm and IOU-based loss functions are inefficient to depict the objective of BBR, which leads to slow convergence and inaccurate regression results. (ii) Most of the loss functions ignore the imbalance problem in BBR that the large number of anchor boxes which have small overlaps with the target boxes contribute most to the optimization of BBR. To mitigate the adverse effects caused thereby, we perform thorough studies to exploit the potential of BBR losses in this paper. Firstly, an Efficient Intersection over Union (EIOU) loss is proposed, which explicitly measures the discrepancies of three geometric factors in BBR, i.e., the overlap area, the central point and the side length. After that, we state the Effective Example Mining (EEM) problem and propose a regression version of focal loss to make the regression process focus on high-quality anchor boxes. Finally, the above two parts are combined to obtain a new loss function, namely Focal-EIOU loss. Extensive experiments on both synthetic and real datasets are performed. Notable superiorities on both the convergence speed and the localization accuracy can be achieved over other BBR losses."
+        ]
+      },
+      "github_urls": []
+    },
+    {
+      "kind": "paper",
+      "key": "mobilenet",
+      "url": "https://arxiv.org/abs/1704.04861",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1704.04861",
+      "metadata": {
+        "citation_title": [
+          "MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications"
+        ],
+        "citation_author": [
+          "Howard, Andrew G.",
+          "Zhu, Menglong",
+          "Chen, Bo",
+          "Kalenichenko, Dmitry",
+          "Wang, Weijun",
+          "Weyand, Tobias",
+          "Andreetto, Marco",
+          "Adam, Hartwig"
+        ],
+        "citation_date": [
+          "2017/04/17"
+        ],
+        "citation_online_date": [
+          "2017/04/17"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/1704.04861"
+        ],
+        "citation_arxiv_id": [
+          "1704.04861"
+        ],
+        "citation_abstract": [
+          "We present a class of efficient models called MobileNets for mobile and embedded vision applications. MobileNets are based on a streamlined architecture that uses depth-wise separable convolutions to build light weight deep neural networks. We introduce two simple global hyper-parameters that efficiently trade off between latency and accuracy. These hyper-parameters allow the model builder to choose the right sized model for their application based on the constraints of the problem. We present extensive experiments on resource and accuracy tradeoffs and show strong performance compared to other popular models on ImageNet classification. We then demonstrate the effectiveness of MobileNets across a wide range of applications and use cases including object detection, finegrain classification, face attributes and large scale geo-localization."
+        ]
+      },
+      "github_urls": []
+    },
+    {
+      "kind": "paper",
+      "key": "dysample",
+      "url": "https://arxiv.org/abs/2308.15085",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2308.15085",
+      "metadata": {
+        "citation_title": [
+          "Learning to Upsample by Learning to Sample"
+        ],
+        "citation_author": [
+          "Liu, Wenze",
+          "Lu, Hao",
+          "Fu, Hongtao",
+          "Cao, Zhiguo"
+        ],
+        "citation_date": [
+          "2023/08/29"
+        ],
+        "citation_online_date": [
+          "2023/08/29"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2308.15085"
+        ],
+        "citation_arxiv_id": [
+          "2308.15085"
+        ],
+        "citation_abstract": [
+          "We present DySample, an ultra-lightweight and effective dynamic upsampler. While impressive performance gains have been witnessed from recent kernel-based dynamic upsamplers such as CARAFE, FADE, and SAPA, they introduce much workload, mostly due to the time-consuming dynamic convolution and the additional sub-network used to generate dynamic kernels. Further, the need for high-res feature guidance of FADE and SAPA somehow limits their application scenarios. To address these concerns, we bypass dynamic convolution and formulate upsampling from the perspective of point sampling, which is more resource-efficient and can be easily implemented with the standard built-in function in PyTorch. We first showcase a naive design, and then demonstrate how to strengthen its upsampling behavior step by step towards our new upsampler, DySample. Compared with former kernel-based dynamic upsamplers, DySample requires no customized CUDA package and has much fewer parameters, FLOPs, GPU memory, and latency. Besides the light-weight characteristics, DySample outperforms other upsamplers across five dense prediction tasks, including semantic segmentation, object detection, instance segmentation, panoptic segmentation, and monocular depth estimation. Code is available at https://github.com/tiny-smart/dysample."
+        ]
+      },
+      "github_urls": [
+        "https://github.com/tiny-smart/dysample",
+        "https://github.com/tiny-smart/dysample."
+      ]
+    },
+    {
+      "kind": "paper",
+      "key": "rfa",
+      "url": "https://arxiv.org/abs/2304.03198",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2304.03198",
+      "metadata": {
+        "citation_title": [
+          "RFAConv: Receptive-Field Attention Convolution for Improving Convolutional Neural Networks"
+        ],
+        "citation_author": [
+          "Zhang, Xin",
+          "Liu, Chen",
+          "Yang, Degang",
+          "Song, Tingting",
+          "Ye, Yichen",
+          "Li, Ke",
+          "Song, Yingze"
+        ],
+        "citation_doi": [
+          "10.1016/j.patcog.2026.113208"
+        ],
+        "citation_date": [
+          "2023/04/06"
+        ],
+        "citation_online_date": [
+          "2026/02/28"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2304.03198"
+        ],
+        "citation_arxiv_id": [
+          "2304.03198"
+        ],
+        "citation_abstract": [
+          "In the realm of deep learning, spatial attention mechanisms have emerged as a vital method for enhancing the performance of convolutional neural networks. However, these mechanisms possess inherent limitations that cannot be overlooked. This work delves into the mechanism of spatial attention and reveals a new insight. It is that the mechanism essentially addresses the issue of convolutional parameter sharing. By addressing this issue, the convolutional kernel can efficiently extract features by employing varying weights at distinct locations. However, current spatial attention mechanisms focus on shallow attention to spatial features, which is insufficient to address the fundamental challenge of parameter sharing in convolutions involving larger kernels. In response to this challenge, we introduce a novel attention mechanism known as Receptive-Field Attention (RFA). Compared to existing spatial attention methods, RFA not only concentrates on the receptive-field spatial features but also offers effective attention weights for large convolutional kernels. Building upon the RFA concept, a Receptive-Field Attention Convolution (RFAConv) is proposed to supplant the conventional standard convolution. Notably, it offers nearly negligible increment of computational overhead and parameters, while significantly improving network performance. Furthermore, this work reveals that current spatial attention mechanisms require enhanced prioritization of receptive-field spatial features to optimize network performance. To validate the advantages of the proposed methods, we conduct many experiments across several authoritative datasets, including ImageNet, COCO, VOC, and Roboflow..."
+        ]
+      },
+      "github_urls": []
+    },
+    {
+      "kind": "paper",
+      "key": "shapeiou",
+      "url": "https://arxiv.org/abs/2312.17663",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2312.17663",
+      "metadata": {
+        "citation_title": [
+          "Shape-IoU: More Accurate Metric considering Bounding Box Shape and Scale"
+        ],
+        "citation_author": [
+          "Zhang, Hao",
+          "Zhang, Shuaijie"
+        ],
+        "citation_date": [
+          "2023/12/29"
+        ],
+        "citation_online_date": [
+          "2024/01/12"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2312.17663"
+        ],
+        "citation_arxiv_id": [
+          "2312.17663"
+        ],
+        "citation_abstract": [
+          "As an important component of the detector localization branch, bounding box regression loss plays a significant role in object detection tasks. The existing bounding box regression methods usually consider the geometric relationship between the GT box and the predicted box, and calculate the loss by using the relative position and shape of the bounding boxes, while ignoring the influence of inherent properties such as the shape and scale of the bounding boxes on bounding box regression. In order to make up for the shortcomings of existing research, this article proposes a bounding box regression method that focuses on the shape and scale of the bounding box itself. Firstly, we analyzed the regression characteristics of the bounding boxes and found that the shape and scale factors of the bounding boxes themselves will have an impact on the regression results. Based on the above conclusions, we propose the Shape IoU method, which can calculate the loss by focusing on the shape and scale of the bounding box itself, thereby making the bounding box regression more accurate. Finally, we validated our method through a large number of comparative experiments, which showed that our method can effectively improve detection performance and outperform existing methods, achieving state-of-the-art performance in different detection tasks.Code is available at https://github.com/malagoutou/Shape-IoU"
+        ]
+      },
+      "github_urls": [
+        "https://github.com/malagoutou/Shape-IoU"
+      ]
+    },
+    {
+      "kind": "paper",
+      "key": "wiou",
+      "url": "https://arxiv.org/abs/2301.10051",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2301.10051",
+      "metadata": {
+        "citation_title": [
+          "Wise-IoU: Bounding Box Regression Loss with Dynamic Focusing Mechanism"
+        ],
+        "citation_author": [
+          "Tong, Zanjia",
+          "Chen, Yuhang",
+          "Xu, Zewei",
+          "Yu, Rong"
+        ],
+        "citation_date": [
+          "2023/01/24"
+        ],
+        "citation_online_date": [
+          "2023/04/08"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2301.10051"
+        ],
+        "citation_arxiv_id": [
+          "2301.10051"
+        ],
+        "citation_abstract": [
+          "The loss function for bounding box regression (BBR) is essential to object detection. Its good definition will bring significant performance improvement to the model. Most existing works assume that the examples in the training data are high-quality and focus on strengthening the fitting ability of BBR loss. If we blindly strengthen BBR on low-quality examples, it will jeopardize localization performance. Focal-EIoU v1 was proposed to solve this problem, but due to its static focusing mechanism (FM), the potential of non-monotonic FM was not fully exploited. Based on this idea, we propose an IoU-based loss with a dynamic non-monotonic FM named Wise-IoU (WIoU). The dynamic non-monotonic FM uses the outlier degree instead of IoU to evaluate the quality of anchor boxes and provides a wise gradient gain allocation strategy. This strategy reduces the competitiveness of high-quality anchor boxes while also reducing the harmful gradient generated by low-quality examples. This allows WIoU to focus on ordinary-quality anchor boxes and improve the detector's overall performance. When WIoU is applied to the state-of-the-art real-time detector YOLOv7, the AP-75 on the MS-COCO dataset is improved from 53.03% to 54.50%. Code is available at https://github.com/Instinct323/wiou."
+        ]
+      },
+      "github_urls": [
+        "https://github.com/Instinct323/wiou",
+        "https://github.com/Instinct323/wiou."
+      ]
+    },
+    {
+      "kind": "paper",
+      "key": "distill",
+      "url": "https://arxiv.org/abs/1503.02531",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1503.02531",
+      "metadata": {
+        "citation_title": [
+          "Distilling the Knowledge in a Neural Network"
+        ],
+        "citation_author": [
+          "Hinton, Geoffrey",
+          "Vinyals, Oriol",
+          "Dean, Jeff"
+        ],
+        "citation_date": [
+          "2015/03/09"
+        ],
+        "citation_online_date": [
+          "2015/03/09"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/1503.02531"
+        ],
+        "citation_arxiv_id": [
+          "1503.02531"
+        ],
+        "citation_abstract": [
+          "A very simple way to improve the performance of almost any machine learning algorithm is to train many different models on the same data and then to average their predictions. Unfortunately, making predictions using a whole ensemble of models is cumbersome and may be too computationally expensive to allow deployment to a large number of users, especially if the individual models are large neural nets. Caruana and his collaborators have shown that it is possible to compress the knowledge in an ensemble into a single model which is much easier to deploy and we develop this approach further using a different compression technique. We achieve some surprising results on MNIST and we show that we can significantly improve the acoustic model of a heavily used commercial system by distilling the knowledge in an ensemble of models into a single model. We also introduce a new type of ensemble composed of one or more full models and many specialist models which learn to distinguish fine-grained classes that the full models confuse. Unlike a mixture of experts, these specialist models can be trained rapidly and in parallel."
+        ]
+      },
+      "github_urls": []
+    },
+    {
+      "kind": "paper",
+      "key": "copypaste",
+      "url": "https://arxiv.org/abs/2012.07177",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2012.07177",
+      "metadata": {
+        "citation_title": [
+          "Simple Copy-Paste is a Strong Data Augmentation Method for Instance Segmentation"
+        ],
+        "citation_author": [
+          "Ghiasi, Golnaz",
+          "Cui, Yin",
+          "Srinivas, Aravind",
+          "Qian, Rui",
+          "Lin, Tsung-Yi",
+          "Cubuk, Ekin D.",
+          "Le, Quoc V.",
+          "Zoph, Barret"
+        ],
+        "citation_date": [
+          "2020/12/13"
+        ],
+        "citation_online_date": [
+          "2021/06/23"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2012.07177"
+        ],
+        "citation_arxiv_id": [
+          "2012.07177"
+        ],
+        "citation_abstract": [
+          "Building instance segmentation models that are data-efficient and can handle rare object categories is an important challenge in computer vision. Leveraging data augmentations is a promising direction towards addressing this challenge. Here, we perform a systematic study of the Copy-Paste augmentation ([13, 12]) for instance segmentation where we randomly paste objects onto an image. Prior studies on Copy-Paste relied on modeling the surrounding visual context for pasting the objects. However, we find that the simple mechanism of pasting objects randomly is good enough and can provide solid gains on top of strong baselines. Furthermore, we show Copy-Paste is additive with semi-supervised methods that leverage extra data through pseudo labeling (e.g. self-training). On COCO instance segmentation, we achieve 49.1 mask AP and 57.3 box AP, an improvement of +0.6 mask AP and +1.5 box AP over the previous state-of-the-art. We further demonstrate that Copy-Paste can lead to significant improvements on the LVIS benchmark. Our baseline model outperforms the LVIS 2020 Challenge winning entry by +3.6 mask AP on rare categories."
+        ]
+      },
+      "github_urls": []
+    },
+    {
+      "kind": "paper",
+      "key": "mixup",
+      "url": "https://arxiv.org/abs/1710.09412",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1710.09412",
+      "metadata": {
+        "citation_title": [
+          "mixup: Beyond Empirical Risk Minimization"
+        ],
+        "citation_author": [
+          "Zhang, Hongyi",
+          "Cisse, Moustapha",
+          "Dauphin, Yann N.",
+          "Lopez-Paz, David"
+        ],
+        "citation_date": [
+          "2017/10/25"
+        ],
+        "citation_online_date": [
+          "2018/04/27"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/1710.09412"
+        ],
+        "citation_arxiv_id": [
+          "1710.09412"
+        ],
+        "citation_abstract": [
+          "Large deep neural networks are powerful, but exhibit undesirable behaviors such as memorization and sensitivity to adversarial examples. In this work, we propose mixup, a simple learning principle to alleviate these issues. In essence, mixup trains a neural network on convex combinations of pairs of examples and their labels. By doing so, mixup regularizes the neural network to favor simple linear behavior in-between training examples. Our experiments on the ImageNet-2012, CIFAR-10, CIFAR-100, Google commands and UCI datasets show that mixup improves the generalization of state-of-the-art neural network architectures. We also find that mixup reduces the memorization of corrupt labels, increases the robustness to adversarial examples, and stabilizes the training of generative adversarial networks."
+        ]
+      },
+      "github_urls": []
+    },
+    {
+      "kind": "paper",
+      "key": "cutmix",
+      "url": "https://arxiv.org/abs/1905.04899",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1905.04899",
+      "metadata": {
+        "citation_title": [
+          "CutMix: Regularization Strategy to Train Strong Classifiers with Localizable Features"
+        ],
+        "citation_author": [
+          "Yun, Sangdoo",
+          "Han, Dongyoon",
+          "Oh, Seong Joon",
+          "Chun, Sanghyuk",
+          "Choe, Junsuk",
+          "Yoo, Youngjoon"
+        ],
+        "citation_date": [
+          "2019/05/13"
+        ],
+        "citation_online_date": [
+          "2019/08/07"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/1905.04899"
+        ],
+        "citation_arxiv_id": [
+          "1905.04899"
+        ],
+        "citation_abstract": [
+          "Regional dropout strategies have been proposed to enhance the performance of convolutional neural network classifiers. They have proved to be effective for guiding the model to attend on less discriminative parts of objects (e.g. leg as opposed to head of a person), thereby letting the network generalize better and have better object localization capabilities. On the other hand, current methods for regional dropout remove informative pixels on training images by overlaying a patch of either black pixels or random noise. Such removal is not desirable because it leads to information loss and inefficiency during training. We therefore propose the CutMix augmentation strategy: patches are cut and pasted among training images where the ground truth labels are also mixed proportionally to the area of the patches. By making efficient use of training pixels and retaining the regularization effect of regional dropout, CutMix consistently outperforms the state-of-the-art augmentation strategies on CIFAR and ImageNet classification tasks, as well as on the ImageNet weakly-supervised localization task. Moreover, unlike previous augmentation methods, our CutMix-trained ImageNet classifier, when used as a pretrained model, results in consistent performance gains in Pascal detection and MS-COCO image captioning benchmarks. We also show that CutMix improves the model robustness against input corruptions and its out-of-distribution detection performances. Source code and pretrained models are available at https://github.com/clovaai/CutMix-PyTorch ."
+        ]
+      },
+      "github_urls": [
+        "https://github.com/clovaai/CutMix-PyTorch"
+      ]
+    },
+    {
+      "kind": "paper",
+      "key": "strip",
+      "url": "https://arxiv.org/abs/2003.13328",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2003.13328",
+      "metadata": {
+        "citation_title": [
+          "Strip Pooling: Rethinking Spatial Pooling for Scene Parsing"
+        ],
+        "citation_author": [
+          "Hou, Qibin",
+          "Zhang, Li",
+          "Cheng, Ming-Ming",
+          "Feng, Jiashi"
+        ],
+        "citation_date": [
+          "2020/03/30"
+        ],
+        "citation_online_date": [
+          "2020/03/30"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2003.13328"
+        ],
+        "citation_arxiv_id": [
+          "2003.13328"
+        ],
+        "citation_abstract": [
+          "Spatial pooling has been proven highly effective in capturing long-range contextual information for pixel-wise prediction tasks, such as scene parsing. In this paper, beyond conventional spatial pooling that usually has a regular shape of NxN, we rethink the formulation of spatial pooling by introducing a new pooling strategy, called strip pooling, which considers a long but narrow kernel, i.e., 1xN or Nx1. Based on strip pooling, we further investigate spatial pooling architecture design by 1) introducing a new strip pooling module that enables backbone networks to efficiently model long-range dependencies, 2) presenting a novel building block with diverse spatial pooling as a core, and 3) systematically comparing the performance of the proposed strip pooling and conventional spatial pooling techniques. Both novel pooling-based designs are lightweight and can serve as an efficient plug-and-play module in existing scene parsing networks. Extensive experiments on popular benchmarks (e.g., ADE20K and Cityscapes) demonstrate that our simple approach establishes new state-of-the-art results. Code is made available at https://github.com/Andrew-Qibin/SPNet."
+        ]
+      },
+      "github_urls": [
+        "https://github.com/Andrew-Qibin/SPNet",
+        "https://github.com/Andrew-Qibin/SPNet."
+      ]
+    },
+    {
+      "kind": "repo",
+      "key": "base",
+      "url": "https://api.github.com/repos/ultralytics/ultralytics",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/ultralytics/ultralytics",
+      "full_name": "ultralytics/ultralytics",
+      "html_url": "https://github.com/ultralytics/ultralytics",
+      "description": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking",
+      "homepage": "https://platform.ultralytics.com",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "kind": "repo",
+      "key": "spd",
+      "url": "https://api.github.com/repos/LabSAINT/SPD-Conv",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/LabSAINT/SPD-Conv",
+      "full_name": "LabSAINT/SPD-Conv",
+      "html_url": "https://github.com/LabSAINT/SPD-Conv",
+      "description": "Code for ECML PKDD 2022 paper: No More Strided Convolutions or Pooling: A Novel CNN Architecture for Low-Resolution Images and Small Objects",
+      "homepage": "",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "kind": "repo",
+      "key": "dcn",
+      "url": "https://api.github.com/repos/msracver/Deformable-ConvNets",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/msracver/Deformable-ConvNets",
+      "full_name": "msracver/Deformable-ConvNets",
+      "html_url": "https://github.com/msracver/Deformable-ConvNets",
+      "description": "Deformable Convolutional Networks",
+      "homepage": null,
+      "default_branch": "master",
+      "archived": false
+    },
+    {
+      "kind": "repo",
+      "key": "operator",
+      "url": "https://api.github.com/repos/pytorch/vision",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/pytorch/vision",
+      "full_name": "pytorch/vision",
+      "html_url": "https://github.com/pytorch/vision",
+      "description": "Datasets, Transforms and Models specific to Computer Vision",
+      "homepage": "https://pytorch.org/vision",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "kind": "repo",
+      "key": "nwd",
+      "url": "https://api.github.com/repos/jwwangchn/NWD",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/jwwangchn/NWD",
+      "full_name": "jwwangchn/NWD",
+      "html_url": "https://github.com/jwwangchn/NWD",
+      "description": "Official code for \"A Normalized Gaussian Wasserstein Distance for Tiny Object Detection\"",
+      "homepage": "",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "kind": "repo",
+      "key": "tood",
+      "url": "https://api.github.com/repos/fcjian/TOOD",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/fcjian/TOOD",
+      "full_name": "fcjian/TOOD",
+      "html_url": "https://github.com/fcjian/TOOD",
+      "description": "TOOD: Task-aligned One-stage Object Detection, ICCV2021 Oral",
+      "homepage": "",
+      "default_branch": "master",
+      "archived": false
+    },
+    {
+      "kind": "repo",
+      "key": "deeplab",
+      "url": "https://api.github.com/repos/tensorflow/models",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/tensorflow/models",
+      "full_name": "tensorflow/models",
+      "html_url": "https://github.com/tensorflow/models",
+      "description": "Models and examples built with TensorFlow",
+      "homepage": "",
+      "default_branch": "master",
+      "archived": false
+    },
+    {
+      "kind": "repo",
+      "key": "yolov9",
+      "url": "https://api.github.com/repos/WongKinYiu/yolov9",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/WongKinYiu/yolov9",
+      "full_name": "WongKinYiu/yolov9",
+      "html_url": "https://github.com/WongKinYiu/yolov9",
+      "description": "Implementation of paper - YOLOv9: Learning What You Want to Learn Using Programmable Gradient Information",
+      "homepage": "",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "kind": "repo",
+      "key": "yolov10",
+      "url": "https://api.github.com/repos/THU-MIG/yolov10",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/THU-MIG/yolov10",
+      "full_name": "THU-MIG/yolov10",
+      "html_url": "https://github.com/THU-MIG/yolov10",
+      "description": "YOLOv10: Real-Time End-to-End Object Detection [NeurIPS 2024] ",
+      "homepage": "https://arxiv.org/abs/2405.14458",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "kind": "repo",
+      "key": "dysample",
+      "url": "https://api.github.com/repos/tiny-smart/dysample",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/tiny-smart/dysample",
+      "full_name": "tiny-smart/dysample",
+      "html_url": "https://github.com/tiny-smart/dysample",
+      "description": "(ICCV'23) Learning to Upsample by Learning to Sample",
+      "homepage": "",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "kind": "repo",
+      "key": "rfa",
+      "url": "https://api.github.com/repos/Liuchen1997/RFAConv",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/Liuchen1997/RFAConv",
+      "full_name": "Liuchen1997/RFAConv",
+      "html_url": "https://github.com/Liuchen1997/RFAConv",
+      "description": "RAFConv: Innovating Spatital Attention and Standard Convolutional Operation",
+      "homepage": "",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "kind": "repo",
+      "key": "shapeiou",
+      "url": "https://api.github.com/repos/malagoutou/Shape-IoU",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/malagoutou/Shape-IoU",
+      "full_name": "malagoutou/Shape-IoU",
+      "html_url": "https://github.com/malagoutou/Shape-IoU",
+      "description": null,
+      "homepage": null,
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "kind": "repo",
+      "key": "wiou",
+      "url": "https://api.github.com/repos/Instinct323/Wise-IoU",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/Instinct323/Wise-IoU",
+      "full_name": "Instinct323/Wise-IoU",
+      "html_url": "https://github.com/Instinct323/Wise-IoU",
+      "description": "Wise-IoU: Bounding Box Regression Loss with Dynamic Focusing Mechanism",
+      "homepage": "https://arxiv.org/abs/2301.10051",
+      "default_branch": "v2",
+      "archived": false
+    },
+    {
+      "kind": "repo",
+      "key": "mixup",
+      "url": "https://api.github.com/repos/facebookresearch/mixup-cifar10",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/facebookresearch/mixup-cifar10",
+      "full_name": "facebookresearch/mixup-cifar10",
+      "html_url": "https://github.com/facebookresearch/mixup-cifar10",
+      "description": "mixup: Beyond Empirical Risk Minimization",
+      "homepage": null,
+      "default_branch": "main",
+      "archived": true
+    },
+    {
+      "kind": "repo",
+      "key": "cutmix",
+      "url": "https://api.github.com/repos/clovaai/CutMix-PyTorch",
+      "status": 200,
+      "final_url": "https://api.github.com/repos/clovaai/CutMix-PyTorch",
+      "full_name": "clovaai/CutMix-PyTorch",
+      "html_url": "https://github.com/clovaai/CutMix-PyTorch",
+      "description": "Official Pytorch implementation of CutMix regularizer",
+      "homepage": "",
+      "default_branch": "master",
+      "archived": false
+    },
+    {
+      "kind": "repo",
+      "key": "strip",
+      "url": "https://api.github.com/repos/Andrew-Qibin/SPNet",
+      "status": 200,
+      "final_url": "https://api.github.com/repositories/249435684",
+      "full_name": "houqb/SPNet",
+      "html_url": "https://github.com/houqb/SPNet",
+      "description": "Code for our CVPR2020 paper \"Strip Pooling: Rethinking Spatial Pooling for Scene Parsing\"",
+      "homepage": "",
+      "default_branch": "master",
+      "archived": false
+    },
+    {
+      "kind": "paper",
+      "key": "cnyolo",
+      "url": "https://api.crossref.org/works/10.1117/1.JEI.33.2.023052",
+      "status": 200,
+      "metadata": {
+        "citation_title": [
+          "CN-YOLO: cascaded network based defect detection approach for insulator aerial images with complex background"
+        ],
+        "citation_author": [
+          "Bao Liu",
+          "Jie Li"
+        ],
+        "citation_doi": [
+          "10.1117/1.jei.33.2.023052"
+        ],
+        "citation_date": [
+          "[[2024, 4, 16]]"
+        ]
+      }
+    }
+  ]
+}
