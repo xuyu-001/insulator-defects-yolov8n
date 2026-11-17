@@ -19,6 +19,18 @@
 
 ## Linux 快速部署
 
+Ubuntu 24.04 新服务器上，已安装 `curl` 且拥有 sudo 权限时，复制这一行即可自动下载、校验、解压、安装依赖并启动：
+
+```bash
+curl -fsSL https://git.xuyu001.work:8003/xuyu/insulator-inspection/raw/tag/v1.0.1/deploy/bootstrap.sh | sudo bash -s -- --host 0.0.0.0
+```
+
+完成后访问 `http://服务器IP:9100/`，审核页为 `/review`，工单页为 `/repair`；需在云安全组和系统防火墙放行 TCP 9100。端口已占用时在命令末尾加 `--port 9101`，随后访问对应端口。入口固定下载 `v1.0.1` 的完整归档并核对 Release 附件中的 SHA-256；不需要手动 clone、解压或配置模型路径。已有安装会被拒绝覆盖。
+
+仅下载校验和预检，可把末尾的 `--host 0.0.0.0` 改成 `--check`。全部参数见 [Linux 部署说明](deploy/README.md)。
+
+需要手动下载时：
+
 下载 Release 的完整源码归档（包含三个模型和报告），解压后在仓库根目录执行：
 
 ```bash

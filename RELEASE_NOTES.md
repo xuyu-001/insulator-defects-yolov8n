@@ -1,4 +1,20 @@
-# v1.0.0 — 绝缘子检测网站与 Linux 部署
+# v1.0.1 — 一行命令部署
+
+发布日期：2026-11-18。
+
+新增 `deploy/bootstrap.sh`：自动从本仓库下载固定版本源码归档，核对发布附件 SHA-256，解压并调用现有 Linux 安装脚本。支持端口、监听地址、安装目录、服务名、固定版本和仅预检参数，结束后清理本次下载临时目录。
+
+Ubuntu 24.04 新服务器执行：
+
+```bash
+curl -fsSL https://git.xuyu001.work:8003/xuyu/insulator-inspection/raw/tag/v1.0.1/deploy/bootstrap.sh | sudo bash -s -- --host 0.0.0.0
+```
+
+完成后访问 `http://服务器IP:9100/`，需放行 TCP 9100。依赖 curl、sudo、systemd、Python 3.12 和正常的软件源/包源访问。已有安装、服务或端口冲突仍会停止，不会覆盖数据。
+
+验证覆盖脚本语法、实际 HTTPS 下载/归档校验/解压、参数传递、预检及已有安装冲突；当前运行网站未重新安装。
+
+## v1.0.0 — 绝缘子检测网站与 Linux 部署
 
 发布日期：2026-11-18。
 

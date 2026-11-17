@@ -1,8 +1,22 @@
-# Linux 部署（v1.0.0）
+# Linux 部署（v1.0.1）
 
 适用于 Ubuntu 24.04、Python 3.12、systemd、x86_64 CPU 的新安装。需要 sudo/root、软件源及 Python 包源可访问，磁盘空间足够容纳 Python/PyTorch 环境。此脚本不会配置 CUDA。发行归档包含网站、三个权重和报告，运行数据库与上传数据在安装时新建。
 
 ## 安装
+
+最省事的方式，在目标 Ubuntu 24.04 服务器执行一行：
+
+```bash
+curl -fsSL https://git.xuyu001.work:8003/xuyu/insulator-inspection/raw/tag/v1.0.1/deploy/bootstrap.sh | sudo bash -s -- --host 0.0.0.0
+```
+
+需要 `curl`、sudo 和正常 HTTPS 访问。`bootstrap.sh` 自动下载固定版本完整归档，核对发布附件 `release-archives.sha256`，解压并转交 `linux.sh`，结束后删除本次临时下载目录；数据库和上传数据保存在正式安装目录。校验失败或下载失败会停止。软件源/Python 包源仍需能访问。
+
+命令末尾可继续加 `--port 9101`、`--app-dir /opt/insulator-demo`、`--service insulator-demo`；`--check` 只下载、校验和预检，不安装软件或启动服务。需要固定其他已发布版本时使用 `--version v1.0.0`。默认下载 `v1.0.1`，入口脚本和实际部署版本均有明确版本号。
+
+上述一行命令显式设置 `--host 0.0.0.0`，完成后访问 `http://服务器IP:9100/`；云安全组和系统防火墙需允许 TCP 9100。只想配反向代理时删去 `--host 0.0.0.0`，保持本机监听。
+
+手动下载方式：
 
 在完整源码归档解压后的仓库根目录运行：
 
