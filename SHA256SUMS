@@ -1,0 +1,3 @@
+a67268bc53494deb01a0760db20bc0fce2069b9b7a38a42d63f15078ca6f9483  models/insulator_defect_yolov8n.pt
+35953fdd1a6b25639def62313a0dbc27dc21927214a174ed368095b85f5f7c40  models/primary.pt
+0faac171710e1673c780d190d9b2da3d4f1adb03578b6ae4cf10a08ab093778e  models/rescue.pt
