@@ -1,0 +1,5 @@
+path: ./datasets/insulator12
+train: images/train
+val: images/val
+test: images/test
+names: [Damage, flashover]
