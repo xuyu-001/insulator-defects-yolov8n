@@ -1,4 +1,4 @@
-# LightConv960 · 绝缘子破损与闪络检测
+# insulator-defects-yolov8n（YOLOv8绝缘子缺陷检测）
 
 巡检图里既有大片破损，也有细窄的闪络痕迹。这个实验保留 YOLOv8n 的三个检测尺度，把卷积预算集中到对缺陷边界更敏感的通道上。在相同 960 输入和训练配方下，训练结构的参数量减少 **30.87%**。两类缺陷对此有不同反应。
 
@@ -64,3 +64,12 @@ python merge_box_branches.py runs/lightconv/seed0/weights/best.pt runs/lightconv
 ---
 
 **分享缘起**　这份小实验主要由 AI 完成代码编写、实验运行和结果整理。出于个人兴趣把通道选择的做法和两类缺陷各自的结果留下来，给做相近课程或毕业设计的人一个可复核的例子。
+
+## 发布下载
+
+当前整理版提供完整代码包、仓库内随附的模型与结果，以及 SHA256 校验文件。
+
+- [GitHub Releases](https://github.com/xuyu-001/insulator-defects-yolov8n/releases)
+- [自建 Git Releases](https://git.xuyu001.work/xuyu/insulator-defects-yolov8n/releases)
+
+旧项目的发行版保存在以 `archive/` 开头的标签中；其代码和指标对应旧版本。
